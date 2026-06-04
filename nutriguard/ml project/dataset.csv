@@ -1,0 +1,998 @@
+﻿ISO code,Country and areas,Survey year,United Nations Region,World Bank Income Classification,WHZ Survey Sample (N),Severe Wasting,Wasting,Overweight,Stunting,Underweight
+AFG,AFGHANISTAN,1997,Asia,Low Income,4846.0,,18.2,6.5,53.2,44.9
+AFG,AFGHANISTAN,2004,Asia,Low Income,946.0,3.5,8.6,4.6,59.3,32.9
+AFG,AFGHANISTAN,2013,Asia,Low Income,4426469.0,4.0,9.5,5.3,40.4,24.6
+AFG,AFGHANISTAN,2018,Asia,Low Income,19539.2,1.6,5.1,4.1,38.2,19.1
+AGO,ANGOLA,1996,Africa,Lower Middle Income,1533.8,1.8,7.7,1.7,61.1,36.2
+AGO,ANGOLA,2007,Africa,Lower Middle Income,10224.0,4.3,8.2,,29.2,15.6
+AGO,ANGOLA,2015-16,Africa,Lower Middle Income,7467.9,1.1,4.9,3.4,37.6,19.0
+ALB,ALBANIA,1996-98,Europe,Upper Middle Income,7642.0,,8.1,9.5,20.4,7.1
+ALB,ALBANIA,2000,Europe,Upper Middle Income,1381.5,6.2,12.2,30.1,39.2,17.0
+ALB,ALBANIA,2005,Europe,Upper Middle Income,1090.2,3.7,7.3,24.8,26.7,6.6
+ALB,ALBANIA,2008-09,Europe,Upper Middle Income,1489.3,5.9,9.6,23.2,23.2,6.3
+ALB,ALBANIA,2017-18,Europe,Upper Middle Income,2366.7,0.5,1.6,16.4,11.3,1.5
+ARG,ARGENTINA,1994,Latin America and the Caribbean,Upper Middle Income,5296.0,,1.6,11.1,7.1,1.7
+ARG,ARGENTINA,1995-96,Latin America and the Caribbean,Upper Middle Income,91943.0,,4.2,13.5,16.9,4.7
+ARG,ARGENTINA,2004-05,Latin America and the Caribbean,Upper Middle Income,999999.0,0.2,1.2,9.9,8.2,2.3
+ARG,ARGENTINA,2018-19,Latin America and the Caribbean,Upper Middle Income,,,1.6,13.6,7.9,1.7
+ARM,ARMENIA,1998,Asia,Upper Middle Income,3241.0,1.0,3.3,10.8,15.1,2.7
+ARM,ARMENIA,2000,Asia,Upper Middle Income,1486.3,0.7,2.5,15.7,17.3,2.6
+ARM,ARMENIA,2005,Asia,Upper Middle Income,1376.9,2.6,5.4,11.4,17.9,4.2
+ARM,ARMENIA,2010,Asia,Upper Middle Income,1410.7,2.0,4.1,16.5,20.9,5.3
+ARM,ARMENIA,2015-16,Asia,Upper Middle Income,1608.8,1.7,4.4,13.7,9.4,2.6
+AUS,AUSTRALIA,1995-96,Oceania,High Income,1036810.0,,0.0,7.9,0.0,0.0
+AUS,AUSTRALIA,2007,Oceania,High Income,1007.0,0.0,0.0,7.7,2.0,0.2
+AUS,AUSTRALIA,2014-15,Oceania,High Income,,,,17.9,,
+AUS,AUSTRALIA,2017-18,Oceania,High Income,,,,22.0,,
+AZE,AZERBAIJAN,1996,Asia,Upper Middle Income,500.0,,3.8,6.1,28.0,8.8
+AZE,AZERBAIJAN,2000,Asia,Upper Middle Income,1787.0,4.1,9.0,6.2,24.2,14.0
+AZE,AZERBAIJAN,2001,Asia,Upper Middle Income,2426.0,,3.2,4.4,18.0,5.9
+AZE,AZERBAIJAN,2006,Asia,Upper Middle Income,2124.7,2.2,6.8,13.9,26.5,8.4
+AZE,AZERBAIJAN,2011,Asia,Upper Middle Income,,2.9,6.6,10.4,16.4,6.5
+AZE,AZERBAIJAN,2013,Asia,Upper Middle Income,3613422.5,1.1,3.2,14.1,17.8,4.9
+BDI,BURUNDI,1987,Africa,Low Income,1956.0,1.3,6.7,1.3,56.2,33.6
+BDI,BURUNDI,2000,Africa,Low Income,2345.0,1.6,8.1,1.5,64.0,39.1
+BDI,BURUNDI,2005,Africa,Low Income,7065.0,,9.0,,57.7,35.2
+BDI,BURUNDI,2010-11,Africa,Low Income,3646.2,1.4,6.0,2.9,57.6,29.1
+BDI,BURUNDI,2016-17,Africa,Low Income,6463.7,0.9,5.1,1.4,55.9,29.3
+BDI,BURUNDI,2018,Africa,Low Income,20814.2,0.8,4.8,1.8,56.6,29.6
+BDI,BURUNDI,2018-19,Africa,Low Income,12064.4,1.0,4.8,2.8,54.0,27.0
+BEL,BELGIUM,2014-15,Europe,High Income,170.4,0.0,0.4,3.9,1.6,1.0
+BEN,BENIN,1996,Africa,Lower Middle Income,2601.0,4.6,12.3,2.4,39.1,26.2
+BEN,BENIN,2001,Africa,Lower Middle Income,4157.8,3.1,9.0,3.1,36.2,19.5
+BEN,BENIN,2008,Africa,Lower Middle Income,1006483.5,1.1,5.0,1.5,37.4,17.8
+BEN,BENIN,2014,Africa,Lower Middle Income,12024.8,0.9,4.5,1.7,34.0,18.0
+BEN,BENIN,2017-18,Africa,Lower Middle Income,12832.1,1.1,5.0,1.9,32.2,16.8
+BFA,BURKINA FASO,1992-93,Africa,Low Income,4557.1,5.9,15.4,2.8,38.7,28.7
+BFA,BURKINA FASO,1998-99,Africa,Low Income,3940.9,5.6,15.5,1.9,41.4,30.9
+BFA,BURKINA FASO,2009,Africa,Low Income,,2.7,11.3,,35.1,26.0
+BFA,BURKINA FASO,2010,Africa,Low Income,7221.9,5.9,15.5,2.8,34.7,26.2
+BFA,BURKINA FASO,2011,Africa,Low Income,47336.8,2.2,10.4,0.7,34.6,25.1
+BFA,BURKINA FASO,2012,Africa,Low Income,18171.7,1.8,10.7,0.6,32.8,24.3
+BFA,BURKINA FASO,2013,Africa,Low Income,15311.2,1.6,8.1,0.8,31.3,20.9
+BFA,BURKINA FASO,2014,Africa,Low Income,15878.9,1.7,8.5,1.1,29.0,20.0
+BFA,BURKINA FASO,2015,Africa,Low Income,20430.0,2.1,10.2,0.9,30.1,22.8
+BFA,BURKINA FASO,2016,Africa,Low Income,9684.4,1.4,7.5,1.2,26.8,18.9
+BFA,BURKINA FASO,2017,Africa,Low Income,19503.9,1.9,8.6,1.7,21.1,16.2
+BFA,BURKINA FASO,2018,Africa,Low Income,23868.8,1.7,8.4,1.0,24.9,17.7
+BFA,BURKINA FASO,2019,Africa,Low Income,21652.2,1.0,8.1,1.6,23.8,16.4
+BGD,BANGLADESH,1985-86,Asia,Lower Middle Income,2675.0,,17.3,0.2,70.9,66.8
+BGD,BANGLADESH,1989-90,Asia,Lower Middle Income,1914.0,,17.5,0.6,63.4,61.5
+BGD,BANGLADESH,1991,Asia,Lower Middle Income,32493.0,2.6,15.2,0.3,73.6,61.2
+BGD,BANGLADESH,1992,Asia,Lower Middle Income,36997.0,3.0,16.1,0.2,71.5,60.6
+BGD,BANGLADESH,1993,Asia,Lower Middle Income,42826.0,2.5,14.0,0.4,69.2,56.1
+BGD,BANGLADESH,1994,Asia,Lower Middle Income,63753.0,3.2,16.7,0.2,67.3,58.0
+BGD,BANGLADESH,1995,Asia,Lower Middle Income,87051.0,2.7,15.1,0.2,65.8,55.2
+BGD,BANGLADESH,1996,Asia,Lower Middle Income,81067.0,2.8,15.5,0.3,63.8,54.0
+BGD,BANGLADESH,1996-97,Asia,Lower Middle Income,5204.1,6.8,20.7,2.4,59.6,53.6
+BGD,BANGLADESH,1998,Asia,Lower Middle Income,49496.0,2.3,15.0,0.2,59.3,50.7
+BGD,BANGLADESH,1999,Asia,Lower Middle Income,49374.0,2.0,13.7,0.6,59.9,49.5
+BGD,BANGLADESH,1999-00,Asia,Lower Middle Income,6007.1,2.5,12.5,0.9,51.1,42.4
+BGD,BANGLADESH,2001,Asia,Lower Middle Income,63444.0,2.3,12.7,0.9,53.2,43.2
+BGD,BANGLADESH,2002,Asia,Lower Middle Income,53315.0,2.1,12.4,1.0,51.4,41.0
+BGD,BANGLADESH,2003,Asia,Lower Middle Income,86999.0,2.1,12.5,1.0,47.8,38.9
+BGD,BANGLADESH,2004,Asia,Lower Middle Income,6253.0,3.5,14.6,0.9,50.5,42.8
+BGD,BANGLADESH,2005,Asia,Lower Middle Income,74758.0,1.9,11.8,1.0,45.9,37.3
+BGD,BANGLADESH,2006,Asia,Lower Middle Income,24302.0,1.6,11.9,0.8,45.1,37.9
+BGD,BANGLADESH,2007,Asia,Lower Middle Income,5487.7,2.9,17.5,1.1,43.2,41.3
+BGD,BANGLADESH,2011,Asia,Lower Middle Income,8169.9,4.1,15.7,1.9,41.3,36.7
+BGD,BANGLADESH,2012-13,Asia,Lower Middle Income,19921.0,1.6,9.6,1.6,42.0,31.9
+BGD,BANGLADESH,2013,Asia,Lower Middle Income,4029.0,4.9,18.1,2.6,38.7,35.1
+BGD,BANGLADESH,2014,Asia,Lower Middle Income,7641.7,3.2,14.4,1.6,36.2,32.8
+BGD,BANGLADESH,2017-18,Asia,Lower Middle Income,8334.5,1.5,8.4,2.2,30.9,21.9
+BGD,BANGLADESH,2019,Asia,Lower Middle Income,22449.7,2.3,9.8,2.4,28.0,22.6
+BGR,BULGARIA,2004,Europe,Upper Middle Income,315.0,1.3,3.2,13.6,8.8,1.6
+BGR,BULGARIA,2007,Europe,Upper Middle Income,2465.0,1.1,4.7,6.9,9.2,3.7
+BGR,BULGARIA,2014,Europe,Upper Middle Income,,2.5,6.3,6.9,7.0,1.9
+BHR,BAHRAIN,1989,Asia,High Income,2033.0,,6.8,7.5,13.9,6.3
+BHR,BAHRAIN,1995,Asia,High Income,673.0,,6.6,,13.6,7.6
+BIH,BOSNIA AND HERZEGOVINA,2000,Europe,Upper Middle Income,2598.0,3.5,7.4,16.3,12.1,4.2
+BIH,BOSNIA AND HERZEGOVINA,2006,Europe,Upper Middle Income,3158.4,1.5,4.0,25.7,11.8,1.6
+BIH,BOSNIA AND HERZEGOVINA,2011-12,Europe,Upper Middle Income,2199.0,1.6,2.3,17.4,8.9,1.6
+BLR,BELARUS,2005,Europe,Upper Middle Income,3031.1,0.6,2.2,9.7,4.5,1.3
+BLZ,BELIZE,1992,Latin America and the Caribbean,Upper Middle Income,8516.0,,,,,5.4
+BLZ,BELIZE,2006,Latin America and the Caribbean,Upper Middle Income,721.8,0.8,1.9,13.6,22.0,5.0
+BLZ,BELIZE,2011,Latin America and the Caribbean,Upper Middle Income,1809.3,1.2,3.3,7.9,19.3,6.2
+BLZ,BELIZE,2015-16,Latin America and the Caribbean,Upper Middle Income,2426.2,0.5,1.8,7.3,15.0,4.6
+BOL,BOLIVIA (PLURINATIONAL STATE OF),1988,Latin America and the Caribbean,Lower Middle Income,151481.0,,,,,9.8
+BOL,BOLIVIA (PLURINATIONAL STATE OF),1989,Latin America and the Caribbean,Lower Middle Income,2563.0,0.5,1.5,7.4,44.0,7.8
+BOL,BOLIVIA (PLURINATIONAL STATE OF),1990,Latin America and the Caribbean,Lower Middle Income,490699.0,,,,,9.7
+BOL,BOLIVIA (PLURINATIONAL STATE OF),1991,Latin America and the Caribbean,Lower Middle Income,536952.0,,,,,10.2
+BOL,BOLIVIA (PLURINATIONAL STATE OF),1992,Latin America and the Caribbean,Lower Middle Income,666872.0,,,,,10.5
+BOL,BOLIVIA (PLURINATIONAL STATE OF),1993-94,Latin America and the Caribbean,Lower Middle Income,2730.0,1.2,3.6,6.7,37.1,11.0
+BOL,BOLIVIA (PLURINATIONAL STATE OF),1998,Latin America and the Caribbean,Lower Middle Income,5993.3,0.7,1.6,10.7,33.2,5.9
+BOL,BOLIVIA (PLURINATIONAL STATE OF),2003-04,Latin America and the Caribbean,Lower Middle Income,9986.0,0.6,1.7,9.2,32.4,5.8
+BOL,BOLIVIA (PLURINATIONAL STATE OF),2008,Latin America and the Caribbean,Lower Middle Income,8564.5,0.5,1.4,8.7,27.1,4.5
+BOL,BOLIVIA (PLURINATIONAL STATE OF),2012,Latin America and the Caribbean,Lower Middle Income,710317.8,0.5,1.5,7.4,18.2,3.6
+BOL,BOLIVIA (PLURINATIONAL STATE OF),2016,Latin America and the Caribbean,Lower Middle Income,5249.9,0.9,2.0,10.1,16.1,3.4
+BRA,BRAZIL,1989,Latin America and the Caribbean,Upper Middle Income,16379083.0,0.9,2.4,7.4,19.8,5.6
+BRA,BRAZIL,1996,Latin America and the Caribbean,Upper Middle Income,4139.3,1.0,2.8,6.1,13.0,4.5
+BRA,BRAZIL,2006-07,Latin America and the Caribbean,Upper Middle Income,12754059.0,0.4,1.8,6.4,7.0,2.2
+BRB,BARBADOS,2012,Latin America and the Caribbean,High Income,402.6,2.0,6.8,12.2,7.7,3.5
+BRN,BRUNEI DARUSSALAM,2009,Asia,High Income,1126.0,0.4,2.9,8.3,19.7,9.6
+BTN,BHUTAN,1986-88,Asia,Lower Middle Income,3273.0,,5.2,3.5,60.9,34.0
+BTN,BHUTAN,1999,Asia,Lower Middle Income,2996.0,0.8,2.5,3.9,47.7,14.1
+BTN,BHUTAN,2008,Asia,Lower Middle Income,2160.0,1.4,4.5,5.4,34.9,10.4
+BTN,BHUTAN,2010,Asia,Lower Middle Income,6071.4,2.0,5.9,7.6,33.5,12.7
+BWA,BOTSWANA,1996,Africa,Upper Middle Income,,,13.2,,35.1,15.1
+BWA,BOTSWANA,2000,Africa,Upper Middle Income,177284.7,2.7,5.9,10.1,29.1,11.1
+BWA,BOTSWANA,2007-08,Africa,Upper Middle Income,2638.5,3.0,7.3,10.0,28.9,11.8
+CAF,CENTRAL AFRICAN REPUBLIC,1994-95,Africa,Low Income,2448.0,2.6,8.7,3.7,41.5,24.0
+CAF,CENTRAL AFRICAN REPUBLIC,2000,Africa,Low Income,11700.0,4.7,10.4,10.8,44.4,21.3
+CAF,CENTRAL AFRICAN REPUBLIC,2006,Africa,Low Income,7775.0,5.0,12.1,8.6,43.6,26.1
+CAF,CENTRAL AFRICAN REPUBLIC,2010-11,Africa,Low Income,10232.4,1.9,7.4,1.8,40.7,23.5
+CAF,CENTRAL AFRICAN REPUBLIC,2012,Africa,Low Income,15457.8,1.6,7.4,2.0,39.7,24.5
+CAF,CENTRAL AFRICAN REPUBLIC,2014,Africa,Low Income,13042.3,1.3,6.2,2.1,38.0,20.0
+CAF,CENTRAL AFRICAN REPUBLIC,2018,Africa,Low Income,15466.0,1.6,6.5,1.0,37.5,19.7
+CAF,CENTRAL AFRICAN REPUBLIC,2018-19,Africa,Low Income,8734.4,1.5,5.4,3.2,39.8,21.5
+CAF,CENTRAL AFRICAN REPUBLIC,2019,Africa,Low Income,12116.6,0.9,5.2,1.5,40.2,20.5
+CAN,CANADA,2004,Northern America,High Income,,,,10.4,,
+CHL,CHILE,1986,Latin America and the Caribbean,High Income,196467.0,,0.7,15.4,13.5,2.2
+CHL,CHILE,1994,Latin America and the Caribbean,High Income,1181816.0,,0.5,10.1,4.2,0.8
+CHL,CHILE,1995,Latin America and the Caribbean,High Income,,,0.5,10.9,3.9,0.8
+CHL,CHILE,1996,Latin America and the Caribbean,High Income,1148353.0,,0.5,10.7,3.7,0.7
+CHL,CHILE,1998,Latin America and the Caribbean,High Income,1063064.0,,0.6,11.2,3.3,0.7
+CHL,CHILE,1999,Latin America and the Caribbean,High Income,1031657.0,,0.5,11.9,3.1,0.7
+CHL,CHILE,2001,Latin America and the Caribbean,High Income,1002454.0,,0.5,12.9,2.8,0.7
+CHL,CHILE,2002,Latin America and the Caribbean,High Income,1022552.0,,0.5,12.0,2.5,0.7
+CHL,CHILE,2003,Latin America and the Caribbean,High Income,1022896.0,,0.5,12.1,2.5,0.6
+CHL,CHILE,2004,Latin America and the Caribbean,High Income,1008335.0,,0.5,12.1,2.4,0.6
+CHL,CHILE,2006,Latin America and the Caribbean,High Income,973578.0,,0.5,11.7,2.2,0.6
+CHL,CHILE,2007,Latin America and the Caribbean,High Income,946528.0,,0.3,9.8,2.1,0.6
+CHL,CHILE,2008,Latin America and the Caribbean,High Income,964033.0,,0.3,9.5,2.0,0.5
+CHL,CHILE,2013,Latin America and the Caribbean,High Income,988663.0,,0.3,10.1,1.8,0.5
+CHL,CHILE,2014,Latin America and the Caribbean,High Income,839435.0,,0.3,9.3,1.8,0.5
+CHN,CHINA,1987,Asia,Upper Middle Income,76130.0,,4.8,,38.3,18.7
+CHN,CHINA,1990,Asia,Upper Middle Income,4332.0,1.4,4.2,5.3,32.3,12.6
+CHN,CHINA,1992,Asia,Upper Middle Income,5535.0,1.3,3.9,7.2,38.0,14.2
+CHN,CHINA,1995,Asia,Upper Middle Income,2832.0,1.8,5.0,13.6,31.2,10.7
+CHN,CHINA,1998,Asia,Upper Middle Income,13838.0,0.6,2.4,5.5,19.8,6.9
+CHN,CHINA,2000,Asia,Upper Middle Income,16460.0,0.5,2.5,3.4,17.8,7.4
+CHN,CHINA,2002,Asia,Upper Middle Income,16564.0,0.8,3.0,9.2,21.8,6.8
+CHN,CHINA,2005,Asia,Upper Middle Income,15987.0,0.8,2.9,5.9,11.7,4.5
+CHN,CHINA,2008,Asia,Upper Middle Income,10726.0,0.6,2.6,5.8,9.8,3.8
+CHN,CHINA,2009,Asia,Upper Middle Income,10635.0,0.7,2.6,5.7,9.0,3.4
+CHN,CHINA,2010,Asia,Upper Middle Income,15399.0,0.7,2.3,6.6,9.4,3.4
+CHN,CHINA,2013,Asia,Upper Middle Income,28839.0,,1.9,9.1,8.1,2.4
+CHN,CHINA,2016-17,Asia,Upper Middle Income,,,1.9,8.5,4.8,
+CIV,CôTE D'IVOIRE,1985-87,Africa,Lower Middle Income,1006.6,2.7,8.5,5.8,19.6,11.7
+CIV,CôTE D'IVOIRE,1994,Africa,Lower Middle Income,3486.0,2.2,8.3,2.5,34.2,20.3
+CIV,CôTE D'IVOIRE,1998-99,Africa,Lower Middle Income,1690.3,1.9,6.9,4.6,31.2,18.2
+CIV,CôTE D'IVOIRE,2007,Africa,Lower Middle Income,854.0,5.4,14.0,4.9,39.0,29.4
+CIV,CôTE D'IVOIRE,2011-12,Africa,Lower Middle Income,3680.5,1.8,7.6,3.2,29.9,15.7
+CIV,CôTE D'IVOIRE,2016,Africa,Lower Middle Income,8809.1,1.2,6.1,1.5,21.6,12.8
+CMR,CAMEROON,1991,Africa,Lower Middle Income,2421.3,1.1,4.5,4.7,31.6,12.9
+CMR,CAMEROON,1998,Africa,Lower Middle Income,2070.0,1.8,6.2,8.2,38.2,17.3
+CMR,CAMEROON,2004,Africa,Lower Middle Income,3867.0,2.3,6.2,8.7,35.6,15.1
+CMR,CAMEROON,2006,Africa,Lower Middle Income,6076.6,2.6,7.6,10.5,37.6,16.5
+CMR,CAMEROON,2011,Africa,Lower Middle Income,6014.5,2.0,5.7,6.5,32.6,15.2
+CMR,CAMEROON,2014,Africa,Lower Middle Income,6775.6,1.3,5.2,6.7,31.7,14.8
+CMR,CAMEROON,2018-19,Africa,Lower Middle Income,5342.9,1.6,4.3,11.0,28.9,11.0
+COD,DEMOCRATIC REPUBLIC OF THE CONGO,1995,Africa,Low Income,4362.0,,11.4,,51.0,30.7
+COD,DEMOCRATIC REPUBLIC OF THE CONGO,2001,Africa,Low Income,9150.1,6.1,15.9,6.7,44.4,30.3
+COD,DEMOCRATIC REPUBLIC OF THE CONGO,2007,Africa,Low Income,4148.7,4.8,10.4,7.0,45.8,25.6
+COD,DEMOCRATIC REPUBLIC OF THE CONGO,2010,Africa,Low Income,10773.7,2.8,8.5,4.9,43.4,24.2
+COD,DEMOCRATIC REPUBLIC OF THE CONGO,2013-14,Africa,Low Income,9397.2,2.9,8.1,4.4,42.7,23.4
+COD,DEMOCRATIC REPUBLIC OF THE CONGO,2017-18,Africa,Low Income,21278.1,2.0,6.4,3.8,41.8,23.1
+COG,CONGO,1987,Africa,Lower Middle Income,2429.0,,6.6,1.6,30.1,16.4
+COG,CONGO,2005,Africa,Lower Middle Income,4697.4,3.0,8.0,8.5,31.2,11.9
+COG,CONGO,2011-12,Africa,Lower Middle Income,4648.3,1.7,6.0,3.5,24.4,11.8
+COG,CONGO,2014-15,Africa,Lower Middle Income,8756.9,2.6,8.2,5.9,21.2,12.3
+COL,COLOMBIA,1986,Latin America and the Caribbean,Upper Middle Income,1317.0,0.3,1.0,4.2,26.6,8.9
+COL,COLOMBIA,1989,Latin America and the Caribbean,Upper Middle Income,1973.0,,3.8,,21.8,8.8
+COL,COLOMBIA,1995,Latin America and the Caribbean,Upper Middle Income,4458.0,0.5,1.7,4.5,19.6,6.3
+COL,COLOMBIA,2000,Latin America and the Caribbean,Upper Middle Income,4118.7,0.4,1.0,5.3,18.2,4.9
+COL,COLOMBIA,2004-05,Latin America and the Caribbean,Upper Middle Income,12752.1,0.4,1.6,4.2,16.0,5.0
+COL,COLOMBIA,2009-10,Latin America and the Caribbean,Upper Middle Income,15774.6,0.2,0.9,4.8,12.6,3.4
+COL,COLOMBIA,2015-16,Latin America and the Caribbean,Upper Middle Income,3822041.5,0.4,1.6,5.7,12.7,3.7
+COM,COMOROS,1991-92,Africa,Lower Middle Income,1954.0,,5.3,,38.5,15.2
+COM,COMOROS,1996,Africa,Lower Middle Income,1005.0,4.5,10.7,5.3,40.0,21.1
+COM,COMOROS,2000,Africa,Lower Middle Income,4313.7,7.2,13.3,21.5,46.9,25.1
+COM,COMOROS,2012,Africa,Lower Middle Income,3168.9,4.5,11.2,10.6,31.1,16.9
+CPV,CABO VERDE,1985,Africa,Lower Middle Income,9450.0,,4.2,,26.8,13.7
+CPV,CABO VERDE,1994,Africa,Lower Middle Income,1610.0,,6.9,,21.4,11.8
+CRI,COSTA RICA,1989,Latin America and the Caribbean,Upper Middle Income,197000.0,,,,,2.4
+CRI,COSTA RICA,1990,Latin America and the Caribbean,Upper Middle Income,190000.0,,,,,2.5
+CRI,COSTA RICA,1991,Latin America and the Caribbean,Upper Middle Income,191000.0,,,,,2.2
+CRI,COSTA RICA,1992,Latin America and the Caribbean,Upper Middle Income,176935.0,,,,,2.0
+CRI,COSTA RICA,1993,Latin America and the Caribbean,Upper Middle Income,174000.0,,,,,2.0
+CRI,COSTA RICA,1994,Latin America and the Caribbean,Upper Middle Income,161000.0,,,,,1.9
+CRI,COSTA RICA,1996,Latin America and the Caribbean,Upper Middle Income,1008.0,,2.4,9.5,8.2,3.8
+CRI,COSTA RICA,2008-09,Latin America and the Caribbean,Upper Middle Income,,,1.0,8.1,5.6,1.1
+CRI,COSTA RICA,2018,Latin America and the Caribbean,Upper Middle Income,312206.3,0.1,1.8,7.5,9.0,2.9
+CUB,CUBA,2000,Latin America and the Caribbean,Upper Middle Income,1571.0,,2.4,,7.0,3.4
+CUB,CUBA,2019,Latin America and the Caribbean,Upper Middle Income,5231.1,0.6,2.0,10.3,7.1,2.4
+CZE,CZECHIA,1991,Europe,High Income,32345.0,,2.8,6.7,3.1,0.9
+CZE,CZECHIA,2001-02,Europe,High Income,16469.0,1.0,4.6,4.4,2.7,2.1
+DEU,GERMANY,2003-06,Europe,High Income,4667.0,0.1,1.0,3.5,1.3,1.1
+DEU,GERMANY,2014-17,Europe,High Income,,,0.3,3.2,1.7,0.5
+DJI,DJIBOUTI,1989-90,Africa,Lower Middle Income,3750.0,,12.5,,28.0,20.2
+DJI,DJIBOUTI,1996,Africa,Lower Middle Income,,,14.9,,31.7,16.0
+DJI,DJIBOUTI,2002,Africa,Lower Middle Income,1425.3,9.6,19.4,8.4,27.1,24.4
+DJI,DJIBOUTI,2012,Africa,Lower Middle Income,3152.5,9.2,21.5,8.1,33.5,29.9
+DOM,DOMINICAN REPUBLIC,1986,Latin America and the Caribbean,Upper Middle Income,1794.0,1.0,3.3,3.8,20.4,8.7
+DOM,DOMINICAN REPUBLIC,1991,Latin America and the Caribbean,Upper Middle Income,2990.6,0.6,2.1,4.3,21.1,8.4
+DOM,DOMINICAN REPUBLIC,1996,Latin America and the Caribbean,Upper Middle Income,3565.3,0.6,2.0,6.7,13.5,4.7
+DOM,DOMINICAN REPUBLIC,2000,Latin America and the Caribbean,Upper Middle Income,1868.5,0.5,1.5,6.9,7.7,3.3
+DOM,DOMINICAN REPUBLIC,2002,Latin America and the Caribbean,Upper Middle Income,10666.1,0.8,2.2,8.6,11.6,4.2
+DOM,DOMINICAN REPUBLIC,2006,Latin America and the Caribbean,Upper Middle Income,3831815936.0,0.4,1.7,6.2,8.4,3.9
+DOM,DOMINICAN REPUBLIC,2007,Latin America and the Caribbean,Upper Middle Income,10769.8,0.9,2.3,8.3,10.1,3.4
+DOM,DOMINICAN REPUBLIC,2013,Latin America and the Caribbean,Upper Middle Income,3667.4,0.8,2.4,7.6,7.1,4.0
+DZA,ALGERIA,1987,Africa,Lower Middle Income,2344.0,,4.0,,16.9,8.0
+DZA,ALGERIA,1992,Africa,Lower Middle Income,4629.0,3.0,7.1,8.7,22.9,9.2
+DZA,ALGERIA,1995,Africa,Lower Middle Income,3825.0,4.2,9.6,13.2,22.5,11.3
+DZA,ALGERIA,2000,Africa,Lower Middle Income,4177.9,1.1,3.1,14.7,23.6,5.4
+DZA,ALGERIA,2002,Africa,Lower Middle Income,4356.9,5.0,9.6,15.1,24.0,11.1
+DZA,ALGERIA,2006,Africa,Lower Middle Income,13884.7,1.7,4.1,12.9,15.4,3.4
+DZA,ALGERIA,2012-13,Africa,Lower Middle Income,13859.6,1.4,4.1,12.4,11.7,3.0
+DZA,ALGERIA,2018-19,Africa,Lower Middle Income,14273.4,1.3,2.7,12.8,9.8,2.7
+ECU,ECUADOR,1986,Latin America and the Caribbean,Upper Middle Income,7798.0,,2.3,,40.2,14.5
+ECU,ECUADOR,1998-99,Latin America and the Caribbean,Upper Middle Income,1368535.5,0.4,2.7,2.6,27.9,10.4
+ECU,ECUADOR,2004,Latin America and the Caribbean,Upper Middle Income,5263.3,0.7,2.0,5.3,29.2,6.7
+ECU,ECUADOR,2005-06,Latin America and the Caribbean,Upper Middle Income,1438765.3,0.5,2.1,5.2,25.9,6.8
+ECU,ECUADOR,2012,Latin America and the Caribbean,Upper Middle Income,1621517.6,0.7,2.4,7.5,25.4,6.4
+ECU,ECUADOR,2013-14,Latin America and the Caribbean,Upper Middle Income,1523945.9,0.6,1.6,8.0,23.9,5.1
+ECU,ECUADOR,2018-19,Latin America and the Caribbean,Upper Middle Income,1583349.8,1.4,3.7,11.7,23.0,5.2
+EGY,EGYPT,1988-89,Africa,Lower Middle Income,2077.0,0.6,1.9,6.9,34.0,9.4
+EGY,EGYPT,1991,Africa,Lower Middle Income,3614.0,2.3,4.5,14.9,34.9,10.5
+EGY,EGYPT,1992-93,Africa,Lower Middle Income,7644.4,1.8,4.0,14.3,31.1,8.2
+EGY,EGYPT,1995-96,Africa,Lower Middle Income,10225.6,2.3,5.7,14.6,34.8,10.8
+EGY,EGYPT,1997-98,Africa,Lower Middle Income,3328.0,,7.5,,30.9,10.2
+EGY,EGYPT,1998,Africa,Lower Middle Income,3997.0,,6.4,,26.3,9.4
+EGY,EGYPT,2000,Africa,Lower Middle Income,10518.5,,,,24.4,
+EGY,EGYPT,2003,Africa,Lower Middle Income,5940.1,1.8,5.2,9.2,20.2,8.7
+EGY,EGYPT,2005,Africa,Lower Middle Income,12827.9,2.5,5.3,14.1,23.9,5.4
+EGY,EGYPT,2008,Africa,Lower Middle Income,10047.2,3.8,7.9,20.4,30.7,6.8
+EGY,EGYPT,2014,Africa,Lower Middle Income,14898.9,4.8,9.5,15.7,22.3,7.0
+ERI,ERITREA,1993,Africa,Low Income,,,11.8,,69.6,36.9
+ERI,ERITREA,1995-96,Africa,Low Income,2371.0,5.1,17.0,1.3,47.8,39.6
+ERI,ERITREA,2002,Africa,Low Income,5721.1,4.8,15.0,1.6,43.0,34.3
+ERI,ERITREA,2010,Africa,Low Income,6633.9,4.0,14.6,2.1,52.5,39.4
+EST,ESTONIA,2013-15,Europe,High Income,75901.4,0.0,1.5,5.0,1.2,0.4
+ETH,ETHIOPIA,1992,Africa,Low Income,20230.0,,9.2,,66.9,41.9
+ETH,ETHIOPIA,2000,Africa,Low Income,10901.3,3.8,12.4,2.0,57.4,41.8
+ETH,ETHIOPIA,2005,Africa,Low Income,5014.6,4.7,12.4,5.1,50.0,34.3
+ETH,ETHIOPIA,2010-11,Africa,Low Income,11223.6,2.9,9.8,1.8,44.4,29.2
+ETH,ETHIOPIA,2014,Africa,Low Income,5132.6,2.7,8.8,2.9,40.4,26.5
+ETH,ETHIOPIA,2016,Africa,Low Income,10549.8,3.0,10.0,2.9,38.3,23.5
+ETH,ETHIOPIA,2019,Africa,Low Income,4990.0,1.2,7.2,2.1,36.8,21.1
+FJI,FIJI,1993,Oceania,Upper Middle Income,618.0,,9.8,2.2,4.3,6.9
+FJI,FIJI,2004,Oceania,Upper Middle Income,818.0,2.0,6.3,5.1,7.5,5.3
+GAB,GABON,2000-01,Africa,Upper Middle Income,3178.8,1.5,4.2,5.5,25.9,9.0
+GAB,GABON,2012,Africa,Upper Middle Income,3998.6,1.3,3.4,7.7,17.0,6.4
+GEO,GEORGIA,1999,Asia,Upper Middle Income,3434.0,,3.1,17.9,16.1,2.7
+GEO,GEORGIA,2005,Asia,Upper Middle Income,1923.7,1.1,3.0,20.8,14.6,2.4
+GEO,GEORGIA,2009,Asia,Upper Middle Income,3130647.0,0.3,1.3,19.8,11.8,1.1
+GEO,GEORGIA,2018,Asia,Upper Middle Income,2010.6,0.1,0.6,6.0,5.8,2.1
+GHA,GHANA,1988,Africa,Lower Middle Income,1934.0,1.6,7.0,0.8,42.6,24.8
+GHA,GHANA,1993-94,Africa,Lower Middle Income,1970.0,3.8,10.9,2.5,41.2,25.8
+GHA,GHANA,1997,Africa,Lower Middle Income,1401260.1,2.2,8.2,2.0,34.7,22.2
+GHA,GHANA,1998-99,Africa,Lower Middle Income,2656.5,2.5,9.9,2.7,30.6,20.1
+GHA,GHANA,2003,Africa,Lower Middle Income,3355.8,2.8,8.4,4.5,35.5,19.0
+GHA,GHANA,2006,Africa,Lower Middle Income,3236.7,1.8,6.0,2.6,27.9,13.9
+GHA,GHANA,2008,Africa,Lower Middle Income,2707.6,2.4,8.7,5.7,28.4,14.4
+GHA,GHANA,2011,Africa,Lower Middle Income,7373.2,1.4,6.2,2.6,22.8,13.4
+GHA,GHANA,2014,Africa,Lower Middle Income,2911.4,0.7,4.7,2.6,18.8,11.2
+GHA,GHANA,2017-18,Africa,Lower Middle Income,8664.5,1.1,6.8,1.4,17.5,12.6
+GIN,GUINEA,1994-95,Africa,Low Income,3542.0,,14.0,,35.3,21.2
+GIN,GUINEA,1999,Africa,Low Income,3097.6,4.0,9.7,4.4,31.1,20.0
+GIN,GUINEA,2005,Africa,Low Income,2902.8,4.2,11.0,5.2,39.3,22.7
+GIN,GUINEA,2007-08,Africa,Low Income,7428.3,2.4,7.2,6.4,34.0,16.4
+GIN,GUINEA,2011-12,Africa,Low Income,7997.1,1.1,5.1,3.0,34.4,16.0
+GIN,GUINEA,2012,Africa,Low Income,3674.0,4.1,10.0,3.8,31.1,18.8
+GIN,GUINEA,2016,Africa,Low Income,7138.3,2.9,8.1,4.0,32.4,18.3
+GIN,GUINEA,2018,Africa,Low Income,4035.0,3.6,9.2,5.6,30.3,16.3
+GMB,GAMBIA,1996,Africa,Low Income,2401.0,,,,36.1,23.2
+GMB,GAMBIA,2000,Africa,Low Income,2596.0,2.5,9.1,3.0,24.1,15.4
+GMB,GAMBIA,2005-06,Africa,Low Income,6421.0,1.8,7.4,2.7,27.7,15.8
+GMB,GAMBIA,2010,Africa,Low Income,11479.9,2.1,9.5,1.9,23.4,17.4
+GMB,GAMBIA,2012,Africa,Low Income,7217.7,1.6,9.5,1.1,21.1,17.9
+GMB,GAMBIA,2013,Africa,Low Income,3679.9,4.3,11.0,3.2,24.6,16.5
+GMB,GAMBIA,2018,Africa,Low Income,9779.1,1.0,6.2,1.2,19.0,13.9
+GMB,GAMBIA,2018,Africa,Low Income,1330.4,1.3,6.0,2.5,13.6,10.3
+GMB,GAMBIA,2019-20,Africa,Low Income,3964.0,0.6,5.1,2.1,17.5,11.6
+GNB,GUINEA-BISSAU,2000,Africa,Low Income,4497.3,4.8,11.8,5.0,33.8,19.8
+GNB,GUINEA-BISSAU,2010,Africa,Low Income,12212.9,1.0,5.9,2.8,32.0,18.0
+GNB,GUINEA-BISSAU,2012,Africa,Low Income,5282.4,0.9,6.2,1.9,26.4,17.0
+GNB,GUINEA-BISSAU,2014,Africa,Low Income,7459.9,1.4,6.0,2.3,27.6,17.0
+GNB,GUINEA-BISSAU,2018-19,Africa,Low Income,7415.6,1.0,5.1,2.6,27.7,16.3
+GNB,GUINEA-BISSAU,2019,Africa,Low Income,6284.8,1.5,7.8,2.2,28.1,18.8
+GNQ,EQUATORIAL GUINEA,1997,Africa,Upper Middle Income,,2.5,4.0,3.4,38.7,13.8
+GNQ,EQUATORIAL GUINEA,2000,Africa,Upper Middle Income,2429.4,4.2,9.2,14.0,42.7,15.7
+GNQ,EQUATORIAL GUINEA,2004,Africa,Upper Middle Income,33334.0,1.3,2.8,8.3,35.0,10.6
+GNQ,EQUATORIAL GUINEA,2011,Africa,Upper Middle Income,1094.0,1.7,3.1,9.7,26.2,5.6
+GRC,GREECE,2003-04,Europe,High Income,2266.0,0.0,0.6,13.6,1.5,0.2
+GTM,GUATEMALA,1987,Latin America and the Caribbean,Upper Middle Income,2227.0,0.4,1.9,2.4,66.2,27.9
+GTM,GUATEMALA,1995,Latin America and the Caribbean,Upper Middle Income,8027.5,1.5,3.8,6.2,55.4,21.7
+GTM,GUATEMALA,1998-99,Latin America and the Caribbean,Upper Middle Income,3761.6,1.4,2.9,6.9,53.1,20.3
+GTM,GUATEMALA,2000,Latin America and the Caribbean,Upper Middle Income,1684954.0,1.6,3.7,7.3,51.0,18.8
+GTM,GUATEMALA,2002,Latin America and the Caribbean,Upper Middle Income,5625.1,0.8,1.9,5.2,54.8,18.2
+GTM,GUATEMALA,2008-09,Latin America and the Caribbean,Upper Middle Income,9331.6,0.2,1.0,4.9,51.5,14.1
+GTM,GUATEMALA,2014-15,Latin America and the Caribbean,Upper Middle Income,12608.7,0.1,0.8,4.9,46.7,12.4
+GUY,GUYANA,1993,Latin America and the Caribbean,Upper Middle Income,16246.0,0.9,6.7,2.1,14.7,13.2
+GUY,GUYANA,1996-97,Latin America and the Caribbean,Upper Middle Income,289.0,,13.3,1.9,14.0,10.3
+GUY,GUYANA,2000,Latin America and the Caribbean,Upper Middle Income,2562.4,4.3,12.1,5.5,13.9,11.9
+GUY,GUYANA,2006-07,Latin America and the Caribbean,Upper Middle Income,2266.9,2.6,8.3,6.8,17.9,10.8
+GUY,GUYANA,2009,Latin America and the Caribbean,Upper Middle Income,1655.8,1.2,5.5,6.7,19.3,11.0
+GUY,GUYANA,2014,Latin America and the Caribbean,Upper Middle Income,3133.7,1.7,6.4,5.3,11.3,8.2
+HND,HONDURAS,1987,Latin America and the Caribbean,Lower Middle Income,3244.0,,2.3,2.7,43.3,18.1
+HND,HONDURAS,1991-92,Latin America and the Caribbean,Lower Middle Income,5485.0,0.5,2.4,3.0,42.7,15.0
+HND,HONDURAS,1993-94,Latin America and the Caribbean,Lower Middle Income,1875.0,,2.7,,45.7,16.1
+HND,HONDURAS,1996,Latin America and the Caribbean,Lower Middle Income,1456.0,0.3,1.6,2.8,38.6,17.9
+HND,HONDURAS,2001,Latin America and the Caribbean,Lower Middle Income,5663.0,0.2,1.3,3.0,35.5,12.8
+HND,HONDURAS,2005-06,Latin America and the Caribbean,Lower Middle Income,9733.3,0.3,1.4,5.8,29.8,8.7
+HND,HONDURAS,2011-12,Latin America and the Caribbean,Lower Middle Income,10253.6,0.3,1.4,5.2,22.6,7.1
+HTI,HAITI,1990,Latin America and the Caribbean,Low Income,1843.0,,5.9,,40.1,23.7
+HTI,HAITI,1994-95,Latin America and the Caribbean,Low Income,2914.3,3.0,9.3,4.3,37.1,23.8
+HTI,HAITI,2000,Latin America and the Caribbean,Low Income,6262.7,1.5,5.5,3.1,28.8,13.9
+HTI,HAITI,2005-06,Latin America and the Caribbean,Low Income,2904.7,3.3,10.2,3.9,29.6,18.9
+HTI,HAITI,2012,Latin America and the Caribbean,Low Income,4591.1,1.3,5.1,3.6,22.0,11.6
+HTI,HAITI,2016-17,Latin America and the Caribbean,Low Income,6645.9,0.8,3.7,3.4,21.9,9.5
+IDN,INDONESIA,1987,Asia,Upper Middle Income,28169.0,,,,,35.9
+IDN,INDONESIA,1989,Asia,Upper Middle Income,14101.0,,,,,31.0
+IDN,INDONESIA,1992,Asia,Upper Middle Income,33742.0,,,,,29.8
+IDN,INDONESIA,1996,Asia,Upper Middle Income,9227.0,,14.9,6.5,48.1,30.3
+IDN,INDONESIA,1998,Asia,Upper Middle Income,25505.0,,,,,25.8
+IDN,INDONESIA,1999,Asia,Upper Middle Income,78849.0,,,,,22.8
+IDN,INDONESIA,2000,Asia,Upper Middle Income,106147.0,0.9,5.5,1.5,42.4,24.8
+IDN,INDONESIA,2001,Asia,Upper Middle Income,96417.0,0.8,5.4,1.5,41.6,23.4
+IDN,INDONESIA,2002,Asia,Upper Middle Income,74360.0,,,,,23.0
+IDN,INDONESIA,2003,Asia,Upper Middle Income,77110.0,,,,,23.1
+IDN,INDONESIA,2004,Asia,Upper Middle Income,3116.0,5.1,14.4,5.1,28.6,19.7
+IDN,INDONESIA,2005,Asia,Upper Middle Income,94652.0,,,,,24.4
+IDN,INDONESIA,2007,Asia,Upper Middle Income,77808.0,6.8,14.8,11.2,40.1,19.6
+IDN,INDONESIA,2010,Asia,Upper Middle Income,18768.0,5.4,12.3,12.3,39.2,18.6
+IDN,INDONESIA,2013,Asia,Upper Middle Income,75232.0,6.7,13.5,11.5,36.4,19.9
+IDN,INDONESIA,2018,Asia,Upper Middle Income,,3.5,10.2,8.0,30.8,17.7
+IND,INDIA,1988-90,Asia,Lower Middle Income,13548.0,,20.3,,62.7,55.5
+IND,INDIA,1991-92,Asia,Lower Middle Income,2948.0,,20.0,,61.9,52.8
+IND,INDIA,1992-93,Asia,Lower Middle Income,38418.0,7.0,19.9,2.9,57.7,51.2
+IND,INDIA,1996-97,Asia,Lower Middle Income,22959.0,,18.4,5.9,45.9,38.4
+IND,INDIA,1998-00,Asia,Lower Middle Income,26403.0,5.7,17.1,2.9,54.2,46.3
+IND,INDIA,2005-06,Asia,Lower Middle Income,49148.5,6.8,20.0,1.9,47.8,43.5
+IND,INDIA,2013-14,Asia,Lower Middle Income,,4.6,15.1,,38.7,29.4
+IND,INDIA,2015-16,Asia,Lower Middle Income,230487.8,7.7,20.8,2.4,37.9,36.3
+IND,INDIA,2016-18,Asia,Lower Middle Income,36533.0,4.9,17.3,1.6,34.7,33.4
+IRN,IRAN (ISLAMIC REPUBLIC OF),1995,Asia,Upper Middle Income,11139.0,,8.1,5.5,24.4,13.8
+IRN,IRAN (ISLAMIC REPUBLIC OF),1998,Asia,Upper Middle Income,2536.0,,6.1,6.9,20.4,9.5
+IRN,IRAN (ISLAMIC REPUBLIC OF),2004,Asia,Upper Middle Income,34200.0,,4.8,,7.1,4.6
+IRN,IRAN (ISLAMIC REPUBLIC OF),2010-11,Asia,Upper Middle Income,,1.4,4.0,,6.8,4.1
+IRQ,IRAQ,1991,Asia,Upper Middle Income,2565.0,,4.4,,27.6,10.4
+IRQ,IRAQ,2000,Asia,Upper Middle Income,14187.6,2.4,6.6,5.5,28.1,12.8
+IRQ,IRAQ,2003,Asia,Upper Middle Income,,,5.6,,33.7,10.1
+IRQ,IRAQ,2004,Asia,Upper Middle Income,16464.0,,6.9,,20.0,8.0
+IRQ,IRAQ,2006,Asia,Upper Middle Income,16262.9,2.7,5.8,15.0,27.5,7.1
+IRQ,IRAQ,2011,Asia,Upper Middle Income,35633.4,2.7,6.5,11.4,22.1,7.2
+IRQ,IRAQ,2018,Asia,Upper Middle Income,16502.0,0.9,3.0,6.1,12.6,3.9
+JAM,JAMAICA,1989,Latin America and the Caribbean,Upper Middle Income,809.0,0.6,3.2,3.7,12.0,5.8
+JAM,JAMAICA,1991-92,Latin America and the Caribbean,Upper Middle Income,709.4,1.2,5.5,2.3,11.8,5.6
+JAM,JAMAICA,1992-93,Latin America and the Caribbean,Upper Middle Income,1797.5,0.3,2.7,3.1,14.4,5.7
+JAM,JAMAICA,1993-94,Latin America and the Caribbean,Upper Middle Income,909.5,2.6,4.4,4.6,12.6,6.1
+JAM,JAMAICA,1994-95,Latin America and the Caribbean,Upper Middle Income,951.2,0.9,3.0,6.2,12.1,4.6
+JAM,JAMAICA,1995,Latin America and the Caribbean,Upper Middle Income,975.8,0.8,4.8,5.9,9.7,4.8
+JAM,JAMAICA,1996,Latin America and the Caribbean,Upper Middle Income,980.4,0.1,2.5,3.8,11.2,5.6
+JAM,JAMAICA,1997,Latin America and the Caribbean,Upper Middle Income,917.8,0.3,2.2,5.5,8.7,3.5
+JAM,JAMAICA,1998,Latin America and the Caribbean,Upper Middle Income,2320.7,0.9,2.6,4.3,9.5,3.8
+JAM,JAMAICA,1999,Latin America and the Caribbean,Upper Middle Income,735.8,0.9,2.4,6.3,5.7,2.1
+JAM,JAMAICA,2000,Latin America and the Caribbean,Upper Middle Income,731.9,1.5,3.0,7.3,7.2,3.9
+JAM,JAMAICA,2001,Latin America and the Caribbean,Upper Middle Income,582.2,1.0,3.2,5.8,6.6,4.0
+JAM,JAMAICA,2002,Latin America and the Caribbean,Upper Middle Income,3251.2,0.7,2.4,8.5,8.2,2.7
+JAM,JAMAICA,2004,Latin America and the Caribbean,Upper Middle Income,792.7,1.1,4.5,7.5,4.9,3.1
+JAM,JAMAICA,2006,Latin America and the Caribbean,Upper Middle Income,614.6,0.9,3.7,6.1,7.5,4.8
+JAM,JAMAICA,2007,Latin America and the Caribbean,Upper Middle Income,664.9,1.2,2.7,8.7,5.4,1.8
+JAM,JAMAICA,2008-09,Latin America and the Caribbean,Upper Middle Income,1581.4,0.3,2.5,7.8,6.9,2.4
+JAM,JAMAICA,2010,Latin America and the Caribbean,Upper Middle Income,592.2,1.5,4.8,4.1,6.0,3.4
+JAM,JAMAICA,2012,Latin America and the Caribbean,Upper Middle Income,1739.8,0.8,3.0,7.8,6.8,2.7
+JAM,JAMAICA,2014,Latin America and the Caribbean,Upper Middle Income,584.3,0.5,3.6,8.3,6.0,2.2
+JAM,JAMAICA,2016,Latin America and the Caribbean,Upper Middle Income,594.9,0.5,3.3,6.8,9.3,4.4
+JOR,JORDAN,1990,Asia,Upper Middle Income,6762.3,1.5,4.0,8.5,20.0,5.1
+JOR,JORDAN,1997,Asia,Upper Middle Income,5650.9,0.6,2.4,4.3,11.1,3.8
+JOR,JORDAN,2002,Asia,Upper Middle Income,4762.1,0.8,2.5,4.5,11.7,3.7
+JOR,JORDAN,2009,Asia,Upper Middle Income,4117.6,0.2,1.6,6.6,8.2,1.9
+JOR,JORDAN,2012,Asia,Upper Middle Income,5924.1,0.7,2.4,4.7,7.8,3.0
+JPN,JAPAN,2010,Asia,High Income,6643.0,0.2,2.3,1.5,7.1,3.4
+KAZ,KAZAKHSTAN,1995,Asia,Upper Middle Income,729.0,1.8,6.4,4.1,23.3,4.4
+KAZ,KAZAKHSTAN,1999,Asia,Upper Middle Income,624.5,1.0,2.5,4.9,13.2,3.8
+KAZ,KAZAKHSTAN,2006,Asia,Upper Middle Income,4399.8,2.3,4.9,16.9,17.5,4.9
+KAZ,KAZAKHSTAN,2010-11,Asia,Upper Middle Income,5015.0,1.7,4.1,13.3,13.1,3.7
+KAZ,KAZAKHSTAN,2015,Asia,Upper Middle Income,5303.8,1.1,3.1,9.3,8.0,2.0
+KEN,KENYA,1985-89,Africa,Lower Middle Income,6957.0,,5.5,,37.0,
+KEN,KENYA,1993,Africa,Lower Middle Income,5006.1,2.6,7.1,5.8,40.2,19.4
+KEN,KENYA,1994,Africa,Lower Middle Income,3712355.3,2.4,6.8,5.1,41.1,17.9
+KEN,KENYA,1998,Africa,Lower Middle Income,3050.0,3.1,7.2,5.8,37.4,17.5
+KEN,KENYA,2000,Africa,Lower Middle Income,6417.7,2.9,7.4,8.1,40.8,17.1
+KEN,KENYA,2003,Africa,Lower Middle Income,5544.4,2.4,6.2,5.8,35.8,16.4
+KEN,KENYA,2005-06,Africa,Lower Middle Income,3818246.3,2.4,6.9,7.9,40.3,18.0
+KEN,KENYA,2008-09,Africa,Lower Middle Income,5705.0,2.1,6.9,5.0,35.5,16.5
+KEN,KENYA,2011,Africa,Lower Middle Income,,2.1,6.3,,26.3,12.7
+KEN,KENYA,2014,Africa,Lower Middle Income,19249.6,1.0,4.2,4.1,26.2,11.2
+KGZ,KYRGYZSTAN,1997,Asia,Lower Middle Income,1034.0,0.8,2.9,8.1,36.2,10.4
+KGZ,KYRGYZSTAN,2005-06,Asia,Lower Middle Income,2944.0,1.0,3.4,10.7,18.1,2.7
+KGZ,KYRGYZSTAN,2009,Asia,Lower Middle Income,,0.3,1.3,4.4,22.6,4.7
+KGZ,KYRGYZSTAN,2012,Asia,Lower Middle Income,4421.0,1.3,2.8,8.9,17.9,3.8
+KGZ,KYRGYZSTAN,2014,Asia,Lower Middle Income,4440.6,0.8,2.8,7.0,12.9,2.8
+KGZ,KYRGYZSTAN,2018,Asia,Lower Middle Income,3440.2,0.7,2.0,6.9,11.8,1.8
+KHM,CAMBODIA,1996,Asia,Lower Middle Income,5773.0,4.5,13.4,6.5,58.6,42.6
+KHM,CAMBODIA,2000,Asia,Lower Middle Income,3617.4,7.5,17.1,4.0,49.0,39.7
+KHM,CAMBODIA,2005-06,Asia,Lower Middle Income,3696.0,1.8,8.5,1.6,42.8,28.3
+KHM,CAMBODIA,2008,Asia,Lower Middle Income,49833504.0,1.9,9.1,2.0,39.5,28.3
+KHM,CAMBODIA,2010-11,Asia,Lower Middle Income,4087.2,2.7,11.0,1.9,39.8,28.9
+KHM,CAMBODIA,2014,Asia,Lower Middle Income,5005.2,2.5,9.7,2.2,32.4,24.1
+KIR,KIRIBATI,1985,Oceania,Lower Middle Income,2941.0,,12.6,15.9,34.4,11.3
+KIR,KIRIBATI,2009,Oceania,Lower Middle Income,1044.4,,,,,15.1
+KIR,KIRIBATI,2018-19,Oceania,Lower Middle Income,2158.6,1.3,3.5,2.1,15.2,6.9
+KOR,REPUBLIC OF KOREA,2003,Asia,High Income,2040.0,0.2,0.9,6.2,2.5,0.9
+KOR,REPUBLIC OF KOREA,2008-11,Asia,High Income,1783845.0,0.1,1.2,7.3,2.5,0.7
+KWT,KUWAIT,1996-97,Asia,High Income,12376.0,,1.7,8.9,5.0,1.5
+KWT,KUWAIT,2001,Asia,High Income,4878.0,0.4,2.2,11.0,4.0,2.2
+KWT,KUWAIT,2002,Asia,High Income,3842.0,0.5,2.2,6.6,3.6,2.1
+KWT,KUWAIT,2003,Asia,High Income,4308.0,0.7,2.6,6.8,3.9,2.3
+KWT,KUWAIT,2004,Asia,High Income,4381.0,1.1,3.4,7.1,4.1,2.8
+KWT,KUWAIT,2005,Asia,High Income,5601.0,1.0,3.3,7.5,4.5,2.7
+KWT,KUWAIT,2006,Asia,High Income,3422.0,0.6,2.8,8.7,4.6,2.7
+KWT,KUWAIT,2007,Asia,High Income,3949.0,0.8,3.6,8.5,5.1,2.9
+KWT,KUWAIT,2008,Asia,High Income,4199.0,0.5,2.2,9.3,5.1,2.3
+KWT,KUWAIT,2009,Asia,High Income,4099.0,0.3,1.8,9.0,3.8,1.7
+KWT,KUWAIT,2010,Asia,High Income,4062.0,0.6,2.4,7.8,4.1,1.7
+KWT,KUWAIT,2011,Asia,High Income,4200.0,0.4,1.7,8.3,4.0,2.1
+KWT,KUWAIT,2012,Asia,High Income,3860.0,0.6,2.4,9.5,4.3,2.2
+KWT,KUWAIT,2013,Asia,High Income,3571.0,0.7,2.7,7.8,4.8,3.1
+KWT,KUWAIT,2014,Asia,High Income,2864.0,0.6,2.4,8.7,5.8,3.0
+KWT,KUWAIT,2015,Asia,High Income,3571.0,,3.1,6.0,4.9,
+KWT,KUWAIT,2016,Asia,High Income,,,2.4,6.8,5.9,
+KWT,KUWAIT,2017,Asia,High Income,,,2.5,5.5,6.4,
+LAO,LAO PEOPLE'S DEMOCRATIC REPUBLIC,1993,Asia,Lower Middle Income,1365.0,,11.8,,53.6,39.8
+LAO,LAO PEOPLE'S DEMOCRATIC REPUBLIC,1994,Asia,Lower Middle Income,2950.0,,12.3,,52.9,35.9
+LAO,LAO PEOPLE'S DEMOCRATIC REPUBLIC,2000,Asia,Lower Middle Income,1420.9,7.5,17.5,2.7,47.5,35.6
+LAO,LAO PEOPLE'S DEMOCRATIC REPUBLIC,2006,Asia,Lower Middle Income,3992.2,1.7,7.4,1.3,47.7,31.6
+LAO,LAO PEOPLE'S DEMOCRATIC REPUBLIC,2011-12,Asia,Lower Middle Income,10814.4,1.4,5.9,2.0,44.2,26.6
+LAO,LAO PEOPLE'S DEMOCRATIC REPUBLIC,2015,Asia,Lower Middle Income,29998.9,2.4,9.7,2.5,35.5,25.5
+LAO,LAO PEOPLE'S DEMOCRATIC REPUBLIC,2017,Asia,Lower Middle Income,11555.1,3.0,9.0,3.5,33.1,21.1
+LBN,LEBANON,1996,Asia,Upper Middle Income,1823.8,1.6,3.6,20.8,17.2,3.5
+LBN,LEBANON,2004,Asia,Upper Middle Income,1128.0,2.9,6.6,16.7,16.5,4.2
+LBR,LIBERIA,1999-00,Africa,Low Income,46034.2,2.2,7.4,4.6,45.3,22.8
+LBR,LIBERIA,2006-07,Africa,Low Income,5440.6,3.0,7.9,4.2,39.6,20.4
+LBR,LIBERIA,2010,Africa,Low Income,6395.0,1.0,4.0,2.7,39.0,16.6
+LBR,LIBERIA,2013,Africa,Low Income,3624.6,2.0,5.6,3.2,32.1,15.3
+LBR,LIBERIA,2016,Africa,Low Income,5925.2,0.7,4.3,2.7,30.1,13.6
+LBR,LIBERIA,2019-20,Africa,Low Income,2830.9,0.5,3.4,4.4,29.8,10.9
+LBY,LIBYA,1995,Africa,Upper Middle Income,4681.2,1.5,3.6,13.4,21.1,4.2
+LBY,LIBYA,2007,Africa,Upper Middle Income,10723.0,2.9,6.5,22.4,21.0,5.6
+LBY,LIBYA,2014,Africa,Upper Middle Income,9876.0,5.3,10.2,29.6,38.1,11.7
+LCA,SAINT LUCIA,2012,Latin America and the Caribbean,Upper Middle Income,282.6,0.7,3.7,6.3,2.5,2.8
+LKA,SRI LANKA,1987,Asia,Lower Middle Income,1974.0,1.6,14.9,0.3,32.3,32.8
+LKA,SRI LANKA,1993,Asia,Lower Middle Income,3088622080.0,2.7,15.0,0.4,28.7,30.3
+LKA,SRI LANKA,1995,Asia,Lower Middle Income,2782.0,,15.3,,26.1,29.3
+LKA,SRI LANKA,2000,Asia,Lower Middle Income,2512.6,2.2,15.9,1.2,18.3,22.9
+LKA,SRI LANKA,2006-07,Asia,Lower Middle Income,7047.8,3.1,15.2,1.7,18.1,22.1
+LKA,SRI LANKA,2009,Asia,Lower Middle Income,2589.0,1.9,11.8,0.8,19.2,21.6
+LKA,SRI LANKA,2012,Asia,Lower Middle Income,7306.0,3.0,21.3,0.6,14.6,26.1
+LKA,SRI LANKA,2016,Asia,Lower Middle Income,7988.1,3.1,15.1,2.0,17.3,20.5
+LSO,LESOTHO,1992,Africa,Lower Middle Income,4687.0,,3.2,,39.2,13.8
+LSO,LESOTHO,1993,Africa,Lower Middle Income,449.0,,22.4,,37.5,18.9
+LSO,LESOTHO,2004-05,Africa,Lower Middle Income,1753.8,2.2,5.6,6.7,44.7,16.6
+LSO,LESOTHO,2009-10,Africa,Lower Middle Income,2137.6,1.5,3.8,7.3,39.3,13.4
+LSO,LESOTHO,2014,Africa,Lower Middle Income,1914.0,0.6,2.8,7.5,33.4,10.5
+LSO,LESOTHO,2018,Africa,Lower Middle Income,3170.9,0.8,2.1,6.6,34.6,10.5
+MAR,MOROCCO,1987,Africa,Lower Middle Income,4404.0,1.5,3.9,5.6,31.0,10.4
+MAR,MOROCCO,1992,Africa,Lower Middle Income,4649.0,1.1,2.6,10.8,30.1,8.1
+MAR,MOROCCO,1996-97,Africa,Lower Middle Income,3653.0,2.0,4.7,13.7,28.9,7.7
+MAR,MOROCCO,2003-04,Africa,Lower Middle Income,5601.9,5.0,10.8,13.4,23.1,9.8
+MAR,MOROCCO,2010-11,Africa,Lower Middle Income,6872.6,1.0,2.3,10.8,14.9,2.9
+MAR,MOROCCO,2017-18,Africa,Lower Middle Income,6076.2,1.1,2.6,10.9,15.1,2.6
+MDA,REPUBLIC OF MOLDOVA,2005,Europe,Lower Middle Income,1581.2,2.4,5.8,8.9,10.7,3.2
+MDA,REPUBLIC OF MOLDOVA,2012,Europe,Lower Middle Income,1724.4,0.5,1.9,4.9,6.4,2.2
+MDG,MADAGASCAR,1992,Africa,Low Income,4318.8,1.2,6.4,1.6,60.5,35.2
+MDG,MADAGASCAR,1993-94,Africa,Low Income,3131.0,,16.4,,54.1,40.9
+MDG,MADAGASCAR,1995,Africa,Low Income,5049.0,,9.0,,55.2,30.4
+MDG,MADAGASCAR,1997,Africa,Low Income,3331.0,2.5,8.9,2.2,58.2,38.0
+MDG,MADAGASCAR,2003-04,Africa,Low Income,5765.9,5.6,15.1,6.2,52.7,36.7
+MDG,MADAGASCAR,2008-09,Africa,Low Income,5830.1,,,,49.4,
+MDG,MADAGASCAR,2012-13,Africa,Low Income,10835.0,0.9,7.5,1.1,48.9,32.6
+MDG,MADAGASCAR,2018,Africa,Low Income,12481.3,1.0,6.4,1.4,41.6,26.4
+MDV,MALDIVES,1994,Asia,Upper Middle Income,1995.0,3.5,16.1,1.2,36.1,32.5
+MDV,MALDIVES,1995,Asia,Upper Middle Income,798.0,,18.9,2.2,33.0,39.0
+MDV,MALDIVES,1997-98,Asia,Upper Middle Income,1486.0,9.2,19.9,9.8,43.0,36.7
+MDV,MALDIVES,2001,Asia,Upper Middle Income,746.0,3.5,13.4,3.9,31.9,25.7
+MDV,MALDIVES,2009,Asia,Upper Middle Income,2839.6,2.7,10.6,6.2,19.0,17.7
+MDV,MALDIVES,2016-17,Asia,Upper Middle Income,2326.9,2.0,9.1,4.9,15.3,14.8
+MEX,MEXICO,1988,Latin America and the Caribbean,Upper Middle Income,8268127.0,2.1,6.1,6.0,26.9,10.9
+MEX,MEXICO,1989,Latin America and the Caribbean,Upper Middle Income,14932.0,1.7,6.1,11.0,26.0,9.6
+MEX,MEXICO,1996,Latin America and the Caribbean,Upper Middle Income,31601.0,,8.5,,25.8,10.3
+MEX,MEXICO,1998-99,Latin America and the Caribbean,Upper Middle Income,10125945.0,0.7,2.0,7.5,21.4,5.6
+MEX,MEXICO,2005-06,Latin America and the Caribbean,Upper Middle Income,9400075.0,0.4,2.0,7.5,15.5,3.4
+MEX,MEXICO,2011-12,Latin America and the Caribbean,Upper Middle Income,10747724.0,0.4,1.6,9.0,13.6,2.8
+MEX,MEXICO,2015,Latin America and the Caribbean,Upper Middle Income,7806.3,0.4,1.0,5.2,12.4,3.9
+MEX,MEXICO,2016,Latin America and the Caribbean,Upper Middle Income,11093877.0,0.3,2.0,5.3,10.0,4.2
+MEX,MEXICO,2018-19,Latin America and the Caribbean,Upper Middle Income,9483218.0,0.4,1.4,6.3,14.1,4.7
+MHL,MARSHALL ISLANDS,2017,Oceania,Upper Middle Income,875.9,1.1,3.5,4.1,34.8,11.9
+MKD,NORTH MACEDONIA,1999,Europe,Upper Middle Income,,0.4,1.7,9.6,8.0,1.9
+MKD,NORTH MACEDONIA,2005,Europe,Upper Middle Income,4222.5,1.3,3.4,16.2,11.3,1.8
+MKD,NORTH MACEDONIA,2011,Europe,Upper Middle Income,1332.0,0.2,1.8,12.4,4.9,1.3
+MKD,NORTH MACEDONIA,2018-19,Europe,Upper Middle Income,1302.6,0.5,3.4,11.2,4.3,0.9
+MLI,MALI,1987,Africa,Low Income,1525.0,3.2,11.3,0.5,35.8,28.6
+MLI,MALI,1995-96,Africa,Low Income,4987.0,9.8,22.0,2.3,39.9,37.7
+MLI,MALI,2001,Africa,Low Income,10568.0,4.2,12.6,3.1,42.5,30.0
+MLI,MALI,2006,Africa,Low Income,12601.5,6.1,15.4,4.6,37.6,27.9
+MLI,MALI,2009-10,Africa,Low Income,22931.3,1.9,8.9,1.0,27.8,18.9
+MLI,MALI,2011,Africa,Low Income,931.1,2.1,10.4,0.8,27.9,20.0
+MLI,MALI,2014,Africa,Low Income,17849.0,3.0,13.1,1.2,28.1,24.1
+MLI,MALI,2015,Africa,Low Income,7761.3,2.9,12.5,0.4,29.0,24.1
+MLI,MALI,2015,Africa,Low Income,14940.9,3.4,13.5,1.9,30.4,25.0
+MLI,MALI,2016,Africa,Low Income,8061.5,2.2,10.6,0.5,26.4,20.2
+MLI,MALI,2017,Africa,Low Income,13955.8,2.5,10.5,1.6,24.6,17.1
+MLI,MALI,2018,Africa,Low Income,9004.2,2.1,9.8,1.1,24.2,18.8
+MLI,MALI,2018,Africa,Low Income,9742.7,2.6,9.0,2.0,26.9,18.6
+MLI,MALI,2019,Africa,Low Income,12980.4,2.0,9.3,0.7,26.4,18.1
+MMR,MYANMAR,1990,Asia,Lower Middle Income,5899.0,,,,,32.5
+MMR,MYANMAR,1991,Asia,Lower Middle Income,5540.0,,12.7,,53.6,37.0
+MMR,MYANMAR,1994,Asia,Lower Middle Income,5994.0,,9.2,,58.7,31.2
+MMR,MYANMAR,1995,Asia,Lower Middle Income,19908.0,,,,,38.7
+MMR,MYANMAR,1997,Asia,Lower Middle Income,4894.0,,9.6,9.7,55.4,28.1
+MMR,MYANMAR,2000,Asia,Lower Middle Income,8492.2,2.9,10.7,2.4,40.8,30.0
+MMR,MYANMAR,2003,Asia,Lower Middle Income,5873.7,3.7,11.7,6.9,42.7,29.2
+MMR,MYANMAR,2009-10,Asia,Lower Middle Income,15430.0,2.1,7.9,2.6,35.1,22.6
+MMR,MYANMAR,2015-16,Asia,Lower Middle Income,4203.9,1.3,6.6,1.5,29.4,18.5
+MMR,MYANMAR,2017-18,Asia,Lower Middle Income,8978.0,0.8,6.7,0.8,26.7,19.1
+MNE,MONTENEGRO,2005-06,Europe,Upper Middle Income,891.3,2.2,4.2,15.7,7.9,2.2
+MNE,MONTENEGRO,2013,Europe,Upper Middle Income,1392.0,1.2,2.8,22.3,9.4,1.0
+MNE,MONTENEGRO,2018-19,Europe,Upper Middle Income,832.3,0.5,2.2,7.3,7.2,3.7
+MNG,MONGOLIA,1992,Asia,Lower Middle Income,1679.0,,2.4,,33.1,11.8
+MNG,MONGOLIA,1999,Asia,Lower Middle Income,4146.0,1.9,4.3,7.0,30.1,10.8
+MNG,MONGOLIA,2000,Asia,Lower Middle Income,5918.0,3.0,7.1,12.7,29.8,11.6
+MNG,MONGOLIA,2004,Asia,Lower Middle Income,1247.0,0.1,0.6,6.1,23.5,4.8
+MNG,MONGOLIA,2005,Asia,Lower Middle Income,3357.2,1.1,2.7,14.2,27.5,5.3
+MNG,MONGOLIA,2010,Asia,Lower Middle Income,21390978.0,0.5,1.8,6.7,15.5,4.7
+MNG,MONGOLIA,2010,Asia,Lower Middle Income,3708.4,0.7,1.6,10.9,15.3,3.3
+MNG,MONGOLIA,2013,Asia,Lower Middle Income,5743.6,0.4,1.0,10.5,10.8,1.6
+MNG,MONGOLIA,2016,Asia,Lower Middle Income,2243.2,0.4,1.2,11.7,7.3,0.8
+MNG,MONGOLIA,2018,Asia,Lower Middle Income,5957.4,0.3,0.9,10.5,9.4,1.8
+MOZ,MOZAMBIQUE,1995,Africa,Low Income,4586.0,,9.6,,59.9,23.9
+MOZ,MOZAMBIQUE,1997,Africa,Low Income,3621.0,4.3,9.8,5.9,48.7,26.3
+MOZ,MOZAMBIQUE,2000-01,Africa,Low Income,1868603.5,3.6,8.1,8.8,50.7,24.5
+MOZ,MOZAMBIQUE,2003-04,Africa,Low Income,9052.2,2.1,5.4,6.3,46.9,21.2
+MOZ,MOZAMBIQUE,2008,Africa,Low Income,10691.4,1.3,4.2,3.6,43.5,18.2
+MOZ,MOZAMBIQUE,2011,Africa,Low Income,10696.5,2.4,6.1,7.8,42.9,15.6
+MOZ,MOZAMBIQUE,2014-15,Africa,Low Income,3739712.8,1.7,4.4,7.0,42.3,15.6
+MRT,MAURITANIA,1988,Africa,Lower Middle Income,931.0,,19.1,,40.2,
+MRT,MAURITANIA,1995-96,Africa,Lower Middle Income,3733.0,,8.7,,49.8,20.3
+MRT,MAURITANIA,2000-01,Africa,Lower Middle Income,3823.7,7.2,15.3,3.8,38.6,29.7
+MRT,MAURITANIA,2007,Africa,Lower Middle Income,8106.6,3.8,13.6,2.3,31.5,25.5
+MRT,MAURITANIA,2008,Africa,Lower Middle Income,558948.9,1.1,8.1,1.0,23.6,16.5
+MRT,MAURITANIA,2011,Africa,Lower Middle Income,8520.0,4.0,13.9,3.2,29.7,24.4
+MRT,MAURITANIA,2012,Africa,Lower Middle Income,6568.2,1.9,11.7,1.2,23.2,20.4
+MRT,MAURITANIA,2015,Africa,Lower Middle Income,9926.0,3.5,14.8,1.3,27.9,24.9
+MRT,MAURITANIA,2018,Africa,Lower Middle Income,13619.7,2.3,11.5,1.5,22.8,19.2
+MUS,MAURITIUS,1985,Africa,High Income,2430.0,,18.3,8.8,27.3,21.1
+MUS,MAURITIUS,1995,Africa,High Income,1537.0,,15.7,6.5,13.6,13.0
+MWI,MALAWI,1992,Africa,Low Income,3418.9,2.1,6.6,9.8,55.4,24.4
+MWI,MALAWI,1995,Africa,Low Income,3654.0,,8.5,,53.8,26.5
+MWI,MALAWI,1997-98,Africa,Low Income,1038651.4,4.1,8.7,17.3,62.3,24.5
+MWI,MALAWI,2000,Africa,Low Income,10728.4,2.9,6.8,8.8,54.7,21.5
+MWI,MALAWI,2002,Africa,Low Income,1682991.6,2.5,6.3,10.0,58.3,21.7
+MWI,MALAWI,2004-05,Africa,Low Income,9440.2,3.2,6.3,10.2,52.5,18.6
+MWI,MALAWI,2006,Africa,Low Income,22347.8,1.5,4.2,11.3,53.1,15.6
+MWI,MALAWI,2009,Africa,Low Income,,0.3,1.8,4.9,48.8,12.1
+MWI,MALAWI,2010,Africa,Low Income,5166.9,1.5,4.0,9.0,47.3,13.9
+MWI,MALAWI,2013-14,Africa,Low Income,18522.7,1.1,3.8,5.1,42.4,16.7
+MWI,MALAWI,2015-16,Africa,Low Income,5785.9,0.6,2.8,4.6,37.4,11.8
+MWI,MALAWI,2015-16,Africa,Low Income,1215962368.0,1.3,4.7,3.2,34.7,17.9
+MWI,MALAWI,2016,Africa,Low Income,2784.6,0.4,2.4,2.3,44.2,15.8
+MWI,MALAWI,2016,Africa,Low Income,3621.1,0.6,3.9,1.5,38.3,15.0
+MWI,MALAWI,2017,Africa,Low Income,3503.0,0.2,2.4,1.6,39.3,12.6
+MWI,MALAWI,2018,Africa,Low Income,3215.8,0.1,1.3,2.5,39.0,11.8
+MWI,MALAWI,2019,Africa,Low Income,3611.0,0.1,0.6,3.8,40.9,9.0
+MYS,MALAYSIA,1990,Asia,Upper Middle Income,316306.0,,,,,22.1
+MYS,MALAYSIA,1991,Asia,Upper Middle Income,323299.0,,,,,23.1
+MYS,MALAYSIA,1992,Asia,Upper Middle Income,325469.0,,,,,22.6
+MYS,MALAYSIA,1993,Asia,Upper Middle Income,313246.0,,,,,20.5
+MYS,MALAYSIA,1994,Asia,Upper Middle Income,317551.0,,,,,19.7
+MYS,MALAYSIA,1995,Asia,Upper Middle Income,344736.0,,,,,17.7
+MYS,MALAYSIA,1999,Asia,Upper Middle Income,5108.0,,15.3,5.5,20.7,16.7
+MYS,MALAYSIA,2006,Asia,Upper Middle Income,2046015.8,4.7,13.2,5.8,17.5,12.7
+MYS,MALAYSIA,2015,Asia,Upper Middle Income,2303534.7,2.8,8.0,7.1,17.7,12.4
+MYS,MALAYSIA,2016,Asia,Upper Middle Income,,,11.5,6.0,20.7,13.7
+MYS,MALAYSIA,2019,Asia,Upper Middle Income,2320768.6,3.6,9.7,5.2,21.8,14.1
+NAM,NAMIBIA,1992,Africa,Upper Middle Income,2552.5,3.2,9.6,4.5,35.6,21.4
+NAM,NAMIBIA,2000,Africa,Upper Middle Income,4272.6,3.0,10.0,3.3,29.3,20.2
+NAM,NAMIBIA,2006-07,Africa,Upper Middle Income,5151.1,2.0,7.6,4.7,29.2,17.4
+NAM,NAMIBIA,2013,Africa,Upper Middle Income,2609.7,2.8,7.1,4.0,22.7,13.2
+NER,NIGER,1985,Africa,Low Income,1672.0,,25.3,,43.8,45.0
+NER,NIGER,1992,Africa,Low Income,4284.1,6.7,18.8,2.0,45.3,38.7
+NER,NIGER,1998,Africa,Low Income,4204.0,6.5,19.8,1.1,50.7,46.9
+NER,NIGER,2000,Africa,Low Income,4831.1,6.1,16.2,1.7,53.5,43.1
+NER,NIGER,2006,Africa,Low Income,4388.8,4.3,12.5,3.5,54.8,39.9
+NER,NIGER,2006,Africa,Low Income,2395348.3,3.1,11.6,0.9,51.0,35.6
+NER,NIGER,2007,Africa,Low Income,2451804.3,3.0,12.5,0.3,49.2,37.9
+NER,NIGER,2008,Africa,Low Income,3756.4,3.1,13.8,0.1,43.8,34.6
+NER,NIGER,2009,Africa,Low Income,2823215.5,2.3,12.5,0.2,45.5,33.5
+NER,NIGER,2010,Africa,Low Income,2720889.8,3.0,16.2,0.1,47.8,40.3
+NER,NIGER,2010,Africa,Low Income,2790001.0,3.6,15.8,0.1,47.4,40.0
+NER,NIGER,2011,Africa,Low Income,2986269.5,2.2,12.6,0.1,50.9,38.4
+NER,NIGER,2012,Africa,Low Income,5821.8,6.7,18.2,3.1,43.5,38.0
+NER,NIGER,2012,Africa,Low Income,8622.1,2.7,13.4,0.8,39.9,32.1
+NER,NIGER,2013,Africa,Low Income,3195429.0,2.5,12.4,0.4,42.5,33.1
+NER,NIGER,2014,Africa,Low Income,4842316.0,2.7,14.2,0.5,42.2,34.6
+NER,NIGER,2015,Africa,Low Income,1689515.9,3.5,13.6,0.6,46.4,35.8
+NER,NIGER,2016,Africa,Low Income,3230436.0,2.1,10.4,1.1,41.3,32.0
+NER,NIGER,2018,Africa,Low Income,3986079.5,3.0,14.1,1.0,48.5,37.5
+NER,NIGER,2019,Africa,Low Income,4461857.5,2.4,9.8,1.4,47.1,31.3
+NGA,NIGERIA,1990,Africa,Lower Middle Income,5854.1,4.4,11.7,3.3,48.7,33.1
+NGA,NIGERIA,1993,Africa,Lower Middle Income,2664.0,,20.6,5.5,43.8,35.1
+NGA,NIGERIA,2003,Africa,Lower Middle Income,5219.0,4.7,11.2,6.3,42.5,26.7
+NGA,NIGERIA,2011,Africa,Lower Middle Income,24168.8,3.1,10.2,3.0,35.8,24.2
+NGA,NIGERIA,2014,Africa,Lower Middle Income,19948.5,1.8,7.9,1.8,33.6,20.6
+NGA,NIGERIA,2015,Africa,Lower Middle Income,17730.5,1.8,7.3,1.6,33.0,19.5
+NGA,NIGERIA,2016-17,Africa,Lower Middle Income,27398.1,2.9,10.8,1.5,43.6,31.5
+NGA,NIGERIA,2018,Africa,Lower Middle Income,16266.6,1.4,6.8,1.2,33.1,19.7
+NGA,NIGERIA,2018,Africa,Lower Middle Income,12694.6,1.8,6.8,2.1,36.8,21.8
+NGA,NIGERIA,2019-20,Africa,Lower Middle Income,16256.1,1.4,6.5,1.6,31.5,18.4
+NIC,NICARAGUA,1993,Latin America and the Caribbean,Lower Middle Income,3609.0,0.9,2.5,5.5,29.6,9.6
+NIC,NICARAGUA,1997-98,Latin America and the Caribbean,Lower Middle Income,6836.6,1.5,3.4,6.9,30.5,10.3
+NIC,NICARAGUA,2001,Latin America and the Caribbean,Lower Middle Income,5740.8,0.9,2.3,7.2,25.1,7.7
+NIC,NICARAGUA,2003-05,Latin America and the Caribbean,Lower Middle Income,1494.0,0.0,0.3,5.2,18.8,4.3
+NIC,NICARAGUA,2006-07,Latin America and the Caribbean,Lower Middle Income,12318.4,0.5,1.5,6.2,23.1,5.7
+NIC,NICARAGUA,2011-12,Latin America and the Caribbean,Lower Middle Income,10310.7,0.7,2.2,8.3,17.3,4.6
+NLD,NETHERLANDS,1996-97,Europe,High Income,5717.1,0.2,1.2,2.7,1.3,1.1
+NLD,NETHERLANDS,2008-09,Europe,High Income,4660.6,0.1,1.0,3.8,1.5,1.0
+NPL,NEPAL,1995,Asia,Lower Middle Income,6781.0,,6.0,,68.2,42.6
+NPL,NEPAL,1996,Asia,Lower Middle Income,3972.0,2.8,12.6,0.7,65.7,47.1
+NPL,NEPAL,1997-98,Asia,Lower Middle Income,17471.2,1.4,7.9,0.4,61.1,38.2
+NPL,NEPAL,2001,Asia,Lower Middle Income,6556.3,2.8,11.3,0.7,56.1,42.8
+NPL,NEPAL,2006,Asia,Lower Middle Income,5342.3,2.7,12.7,0.6,49.1,38.6
+NPL,NEPAL,2011,Asia,Lower Middle Income,2521.4,2.9,11.2,1.5,40.1,28.9
+NPL,NEPAL,2014,Asia,Lower Middle Income,5217.7,3.2,11.3,2.1,37.1,29.7
+NPL,NEPAL,2016,Asia,Lower Middle Income,1698.4,2.4,11.4,0.9,37.2,30.2
+NPL,NEPAL,2016-17,Asia,Lower Middle Income,2502.2,1.9,9.6,1.2,36.1,27.3
+NPL,NEPAL,2019,Asia,Lower Middle Income,6622.7,2.9,12.0,2.6,31.5,24.4
+NRU,NAURU,2007,Oceania,High Income,267.0,0.2,1.0,2.8,24.0,4.8
+OMN,OMAN,1991,Asia,High Income,764.0,,7.8,8.4,24.2,18.6
+OMN,OMAN,1994-95,Asia,High Income,639.0,0.8,7.2,1.0,21.1,10.4
+OMN,OMAN,1999,Asia,High Income,13960.9,1.3,7.8,1.6,15.8,13.0
+OMN,OMAN,2008-09,Asia,High Income,8105.0,0.8,7.1,1.7,9.8,8.6
+OMN,OMAN,2014,Asia,High Income,4548.0,2.4,7.5,4.4,14.1,9.7
+OMN,OMAN,2016-17,Asia,High Income,,3.1,9.3,4.2,11.4,11.2
+PAK,PAKISTAN,1985-87,Asia,Lower Middle Income,6707.0,,24.0,7.8,62.5,44.4
+PAK,PAKISTAN,1990-91,Asia,Lower Middle Income,4432.5,4.8,12.5,5.4,53.9,38.4
+PAK,PAKISTAN,1990-94,Asia,Lower Middle Income,3240.0,5.0,17.2,1.6,42.7,35.3
+PAK,PAKISTAN,1995,Asia,Lower Middle Income,7368.0,,,,,34.2
+PAK,PAKISTAN,2001,Asia,Lower Middle Income,10027.0,5.8,14.1,4.8,41.4,31.2
+PAK,PAKISTAN,2011,Asia,Lower Middle Income,23946326.0,5.8,14.9,6.6,43.6,31.4
+PAK,PAKISTAN,2012-13,Asia,Lower Middle Income,3838.1,3.3,10.5,4.8,45.0,31.8
+PAK,PAKISTAN,2017-18,Asia,Lower Middle Income,3622.4,2.4,7.1,2.5,37.6,23.1
+PAN,PANAMA,1997,Latin America and the Caribbean,High Income,276728.7,0.3,1.3,6.4,16.8,5.0
+PAN,PANAMA,2003,Latin America and the Caribbean,High Income,313164.8,0.4,1.6,11.1,23.7,5.3
+PAN,PANAMA,2008,Latin America and the Caribbean,High Income,288852.5,0.3,1.2,9.7,19.0,3.9
+PAN,PANAMA,2019,Latin America and the Caribbean,High Income,440088.0,,,,15.8,3.0
+PER,PERU,1991-92,Latin America and the Caribbean,Upper Middle Income,7205.2,0.6,1.9,9.3,37.3,8.8
+PER,PERU,1996,Latin America and the Caribbean,Upper Middle Income,13828.7,0.7,1.6,9.9,31.6,5.7
+PER,PERU,2000,Latin America and the Caribbean,Upper Middle Income,10710.4,0.4,1.1,11.8,31.3,5.2
+PER,PERU,2005,Latin America and the Caribbean,Upper Middle Income,1911.5,0.1,1.0,9.1,29.2,5.4
+PER,PERU,2007-08,Latin America and the Caribbean,Upper Middle Income,7911.2,0.2,0.8,10.0,28.0,4.3
+PER,PERU,2009,Latin America and the Caribbean,Upper Middle Income,9179.9,0.2,0.6,10.3,23.9,4.3
+PER,PERU,2010,Latin America and the Caribbean,Upper Middle Income,8725.8,0.1,0.7,8.0,23.3,4.3
+PER,PERU,2011,Latin America and the Caribbean,Upper Middle Income,8869.0,0.1,0.4,8.8,19.5,4.2
+PER,PERU,2012,Latin America and the Caribbean,Upper Middle Income,9189.9,0.1,0.6,7.2,18.4,3.4
+PER,PERU,2013,Latin America and the Caribbean,Upper Middle Income,8287.1,0.2,0.4,8.5,17.6,3.6
+PER,PERU,2014,Latin America and the Caribbean,Upper Middle Income,9136.4,0.1,0.6,8.8,14.8,3.2
+PER,PERU,2015,Latin America and the Caribbean,Upper Middle Income,11110.1,0.1,0.6,8.2,14.7,3.4
+PER,PERU,2016,Latin America and the Caribbean,Upper Middle Income,10541.3,0.1,0.6,7.7,13.1,3.2
+PER,PERU,2017,Latin America and the Caribbean,Upper Middle Income,9284.7,0.1,0.5,8.0,12.8,3.2
+PER,PERU,2018,Latin America and the Caribbean,Upper Middle Income,8859.3,0.1,0.5,8.6,12.2,2.6
+PER,PERU,2019,Latin America and the Caribbean,Upper Middle Income,8301.1,0.1,0.4,8.1,12.2,2.4
+PHL,PHILIPPINES,1987,Asia,Lower Middle Income,2250.0,,5.7,,44.7,29.3
+PHL,PHILIPPINES,1989-90,Asia,Lower Middle Income,5629.0,,6.9,,43.3,29.9
+PHL,PHILIPPINES,1992,Asia,Lower Middle Income,5858.0,,8.8,1.7,40.9,29.8
+PHL,PHILIPPINES,1993,Asia,Lower Middle Income,4229.0,,9.1,,38.9,26.3
+PHL,PHILIPPINES,1998,Asia,Lower Middle Income,24308.0,,8.0,1.9,38.3,28.3
+PHL,PHILIPPINES,2003,Asia,Lower Middle Income,3499.0,1.6,6.0,2.4,33.8,20.7
+PHL,PHILIPPINES,2008-09,Asia,Lower Middle Income,10414185.0,1.7,6.6,2.8,32.0,20.6
+PHL,PHILIPPINES,2011,Asia,Lower Middle Income,60519772.0,2.0,7.0,3.7,33.4,20.2
+PHL,PHILIPPINES,2013-14,Asia,Lower Middle Income,10243911.0,2.4,7.6,4.5,30.0,19.9
+PHL,PHILIPPINES,2015,Asia,Lower Middle Income,10432478.0,1.6,6.8,3.3,33.1,21.4
+PHL,PHILIPPINES,2018,Asia,Lower Middle Income,,,5.6,4.0,30.3,19.1
+PNG,PAPUA NEW GUINEA,1982-83,Oceania,Lower Middle Income,27510.0,1.2,5.5,3.1,46.0,22.8
+PNG,PAPUA NEW GUINEA,2005,Oceania,Lower Middle Income,924.0,0.8,4.4,3.4,43.9,18.1
+PNG,PAPUA NEW GUINEA,2009-11,Oceania,Lower Middle Income,945910.6,6.4,14.1,13.7,49.5,27.8
+POL,POLAND,2009,Europe,High Income,,,,,2.9,
+POL,POLAND,2010-12,Europe,High Income,3222.0,0.0,0.7,5.0,0.8,0.7
+POL,POLAND,2014,Europe,High Income,,,,,2.6,
+PRK,DEMOCRATIC PEOPLE'S REPUBLIC OF KOREA,1998,Asia,Low Income,1263.0,,20.8,,63.9,55.5
+PRK,DEMOCRATIC PEOPLE'S REPUBLIC OF KOREA,2000,Asia,Low Income,4175.0,,12.2,,51.0,24.7
+PRK,DEMOCRATIC PEOPLE'S REPUBLIC OF KOREA,2002,Asia,Low Income,5297.0,3.5,8.7,0.9,44.7,17.8
+PRK,DEMOCRATIC PEOPLE'S REPUBLIC OF KOREA,2004,Asia,Low Income,4795.0,,8.5,,43.1,20.6
+PRK,DEMOCRATIC PEOPLE'S REPUBLIC OF KOREA,2009,Asia,Low Income,2172.0,0.5,5.2,0.0,32.4,18.8
+PRK,DEMOCRATIC PEOPLE'S REPUBLIC OF KOREA,2012,Asia,Low Income,,0.6,4.0,,27.9,15.2
+PRK,DEMOCRATIC PEOPLE'S REPUBLIC OF KOREA,2017,Asia,Low Income,2271.0,0.5,2.5,2.3,19.1,9.3
+PRT,PORTUGAL,2015-16,Europe,High Income,319966.5,0.1,0.6,7.1,3.2,0.4
+PRY,PARAGUAY,1990,Latin America and the Caribbean,Upper Middle Income,3450.1,0.2,0.6,6.3,18.3,2.8
+PRY,PARAGUAY,1997-98,Latin America and the Caribbean,Upper Middle Income,646679.0,0.4,1.6,6.4,,
+PRY,PARAGUAY,2005,Latin America and the Caribbean,Upper Middle Income,483612.0,,1.1,7.1,17.5,3.4
+PRY,PARAGUAY,2011-12,Latin America and the Caribbean,Upper Middle Income,558648.0,0.4,2.6,11.3,10.7,2.6
+PRY,PARAGUAY,2016,Latin America and the Caribbean,Upper Middle Income,4427.7,0.4,1.0,12.4,5.6,1.3
+PSE,STATE OF PALESTINE,1996,Asia,Lower Middle Income,4019.8,0.9,3.0,4.3,7.8,2.5
+PSE,STATE OF PALESTINE,2000,Asia,Lower Middle Income,560195.5,0.7,2.0,8.3,10.7,2.2
+PSE,STATE OF PALESTINE,2004,Asia,Lower Middle Income,5341.5,1.4,3.2,8.8,10.5,3.3
+PSE,STATE OF PALESTINE,2006-07,Asia,Lower Middle Income,9359.5,0.7,1.8,11.4,13.6,2.6
+PSE,STATE OF PALESTINE,2010,Asia,Lower Middle Income,9157.1,1.0,3.3,5.3,10.9,3.7
+PSE,STATE OF PALESTINE,2014,Asia,Lower Middle Income,7222.0,0.3,1.2,8.2,7.4,1.4
+PSE,STATE OF PALESTINE,2019-20,Asia,Lower Middle Income,5837.5,0.6,1.3,8.6,8.7,2.1
+QAT,QATAR,1995,Asia,High Income,1180.0,,2.1,10.4,11.6,4.8
+ROU,ROMANIA,1991,Europe,High Income,10957.0,,3.3,4.0,11.2,5.0
+ROU,ROMANIA,1999,Europe,High Income,21103.0,0.8,3.6,10.1,15.3,3.4
+ROU,ROMANIA,2000,Europe,High Income,22225.0,1.1,4.3,8.9,12.8,3.7
+ROU,ROMANIA,2001,Europe,High Income,22667.0,1.0,3.9,9.1,14.0,3.8
+ROU,ROMANIA,2002,Europe,High Income,15533.0,0.7,3.5,8.3,12.8,3.5
+RWA,RWANDA,1992,Africa,Low Income,4498.3,1.8,5.0,4.0,56.8,24.2
+RWA,RWANDA,1996,Africa,Low Income,1115.0,,11.0,,45.4,22.6
+RWA,RWANDA,2000,Africa,Low Income,6792.8,3.8,8.7,7.1,47.9,20.3
+RWA,RWANDA,2005,Africa,Low Income,3999.1,1.7,4.9,6.7,51.4,17.9
+RWA,RWANDA,2009,Africa,Low Income,6139.0,2.2,5.1,,46.6,14.3
+RWA,RWANDA,2010-11,Africa,Low Income,4407.7,0.9,2.9,6.9,44.3,11.7
+RWA,RWANDA,2012,Africa,Low Income,4457.1,0.5,2.4,6.0,43.8,12.0
+RWA,RWANDA,2014-15,Africa,Low Income,3881.2,0.7,2.3,7.9,38.3,9.6
+RWA,RWANDA,2015,Africa,Low Income,4050.6,0.4,2.0,5.6,36.9,8.9
+RWA,RWANDA,2018,Africa,Low Income,1546624.9,0.3,2.0,2.4,34.8,12.6
+RWA,RWANDA,2019-20,Africa,Low Income,4160.0,0.2,1.1,5.6,33.1,7.7
+SAU,SAUDI ARABIA,1994,Asia,High Income,23821.0,,2.9,1.2,21.4,13.5
+SAU,SAUDI ARABIA,2004-05,Asia,High Income,15601.0,4.5,11.8,6.1,9.3,5.3
+SDN,SUDAN,2006,Africa,Low Income,4151294.0,5.7,14.5,4.2,38.3,27.0
+SDN,SUDAN,2010,Africa,Low Income,12187.8,4.1,15.4,1.5,34.1,29.8
+SDN,SUDAN,2014,Africa,Low Income,11712.3,4.5,16.3,3.0,38.2,33.0
+SEN,SENEGAL,1986,Africa,Lower Middle Income,630.0,1.2,5.1,2.3,26.5,17.0
+SEN,SENEGAL,1991-92,Africa,Lower Middle Income,,,9.0,4.0,34.4,20.4
+SEN,SENEGAL,1992-93,Africa,Lower Middle Income,4047.0,3.0,9.4,4.0,29.8,19.0
+SEN,SENEGAL,1996,Africa,Lower Middle Income,,,8.2,,28.8,19.6
+SEN,SENEGAL,2000,Africa,Lower Middle Income,1098683.0,2.9,10.0,3.2,26.0,17.8
+SEN,SENEGAL,2005,Africa,Lower Middle Income,3010.1,2.3,8.7,2.5,19.9,14.5
+SEN,SENEGAL,2010-11,Africa,Lower Middle Income,3925.2,2.3,9.8,2.7,26.7,18.4
+SEN,SENEGAL,2012,Africa,Lower Middle Income,27514.4,1.2,8.7,0.7,15.5,14.4
+SEN,SENEGAL,2012-13,Africa,Lower Middle Income,5961.4,1.9,9.0,1.4,18.8,16.7
+SEN,SENEGAL,2014,Africa,Lower Middle Income,5977.8,0.7,5.9,1.3,18.8,12.8
+SEN,SENEGAL,2015,Africa,Lower Middle Income,6096.6,1.5,7.8,1.0,20.7,16.1
+SEN,SENEGAL,2016,Africa,Lower Middle Income,5749.6,1.2,7.1,0.9,17.1,13.8
+SEN,SENEGAL,2017,Africa,Lower Middle Income,10910.6,1.5,9.0,0.9,16.5,14.4
+SEN,SENEGAL,2018,Africa,Lower Middle Income,6097.0,1.2,7.8,1.5,18.8,15.1
+SEN,SENEGAL,2019,Africa,Lower Middle Income,9358.1,2.2,8.1,2.6,18.8,13.3
+SEN,SENEGAL,2019,Africa,Lower Middle Income,5478.3,1.2,8.1,2.3,17.9,14.4
+SGP,SINGAPORE,2000,Asia,High Income,16220.0,0.5,3.6,2.6,4.4,3.3
+SLB,SOLOMON ISLANDS,1989,Oceania,Lower Middle Income,3980.0,2.0,7.4,1.9,33.7,16.3
+SLB,SOLOMON ISLANDS,2006-07,Oceania,Lower Middle Income,2029.0,1.4,4.3,2.5,32.8,11.8
+SLB,SOLOMON ISLANDS,2015,Oceania,Lower Middle Income,3766.9,3.6,8.5,4.5,31.7,16.2
+SLE,SIERRA LEONE,1989,Africa,Low Income,4424.0,,8.4,,41.4,23.7
+SLE,SIERRA LEONE,1990,Africa,Low Income,4595.0,,10.2,,40.9,25.4
+SLE,SIERRA LEONE,2000,Africa,Low Income,1976.7,3.9,11.6,4.8,35.5,23.4
+SLE,SIERRA LEONE,2005,Africa,Low Income,4428.5,4.2,10.2,5.9,45.0,27.2
+SLE,SIERRA LEONE,2010,Africa,Low Income,13285.3,1.6,7.5,1.4,32.7,18.5
+SLE,SIERRA LEONE,2014,Africa,Low Income,10801.0,1.0,4.6,2.1,29.1,13.0
+SLE,SIERRA LEONE,2017,Africa,Low Income,11637.4,2.3,6.8,4.2,31.0,15.6
+SLE,SIERRA LEONE,2017,Africa,Low Income,11299.3,1.0,5.1,2.0,29.3,13.6
+SLE,SIERRA LEONE,2019,Africa,Low Income,4870.3,1.1,5.4,4.5,29.5,13.5
+SLV,EL SALVADOR,1988,Latin America and the Caribbean,Lower Middle Income,2002.0,0.5,2.2,3.0,36.7,11.1
+SLV,EL SALVADOR,1993,Latin America and the Caribbean,Lower Middle Income,7787.0,0.5,1.5,3.7,31.6,8.0
+SLV,EL SALVADOR,1998,Latin America and the Caribbean,Lower Middle Income,13788.4,0.4,1.5,3.9,32.3,9.7
+SLV,EL SALVADOR,2002-03,Latin America and the Caribbean,Lower Middle Income,6367.8,0.3,1.3,5.8,24.6,6.1
+SLV,EL SALVADOR,2008,Latin America and the Caribbean,Lower Middle Income,605724.1,0.5,1.6,5.7,20.8,6.7
+SLV,EL SALVADOR,2014,Latin America and the Caribbean,Lower Middle Income,7228.6,0.4,2.1,6.4,13.6,5.0
+SOM,SOMALIA,1999,Africa,Low Income,3582.0,,19.3,,29.2,22.8
+SOM,SOMALIA,2006,Africa,Low Income,5695.6,4.4,13.3,4.7,42.0,32.8
+SOM,SOMALIA,2009,Africa,Low Income,1137.1,4.3,14.3,3.0,25.3,22.5
+SRB,SERBIA,2005-06,Europe,Upper Middle Income,3525.0,1.8,4.5,19.3,8.1,1.8
+SRB,SERBIA,2010,Europe,Upper Middle Income,3004.3,0.8,3.5,15.6,6.6,1.6
+SRB,SERBIA,2014,Europe,Upper Middle Income,2353.1,1.1,3.9,13.9,6.0,1.8
+SRB,SERBIA,2019,Europe,Upper Middle Income,1250.7,0.5,2.6,10.9,5.4,1.0
+SSD,SOUTH SUDAN,2006,Africa,Low Income,1329786.0,12.9,24.6,10.9,36.2,32.5
+SSD,SOUTH SUDAN,2010,Africa,Low Income,6378.0,9.9,22.7,6.0,31.3,27.7
+STP,SAO TOME AND PRINCIPE,1986,Africa,Lower Middle Income,2155.0,,6.0,,32.0,14.5
+STP,SAO TOME AND PRINCIPE,2014,Africa,Lower Middle Income,1939.2,0.8,4.0,2.4,17.2,8.8
+STP,SAO TOME AND PRINCIPE,2019,Africa,Lower Middle Income,1818.7,1.4,4.1,4.5,11.7,5.4
+SUR,SURINAME,1999-00,Latin America and the Caribbean,Upper Middle Income,1768.2,2.0,7.0,2.9,14.1,11.1
+SUR,SURINAME,2006,Latin America and the Caribbean,Upper Middle Income,1980.6,1.0,4.9,4.0,10.6,7.5
+SUR,SURINAME,2010,Latin America and the Caribbean,Upper Middle Income,2870.3,0.8,5.0,4.0,8.8,5.8
+SUR,SURINAME,2018,Latin America and the Caribbean,Upper Middle Income,3352.9,1.0,5.5,3.5,8.3,6.7
+SWZ,ESWATINI,2000,Africa,Lower Middle Income,3405.8,0.7,1.7,14.9,36.5,9.1
+SWZ,ESWATINI,2006-07,Africa,Lower Middle Income,3029.4,1.2,2.9,11.1,29.2,6.0
+SWZ,ESWATINI,2008,Africa,Lower Middle Income,,0.3,1.1,,40.4,7.3
+SWZ,ESWATINI,2010,Africa,Lower Middle Income,2572.0,0.4,0.8,10.7,30.9,5.9
+SWZ,ESWATINI,2014,Africa,Lower Middle Income,2640.6,0.4,2.0,9.0,25.5,5.8
+SYC,SEYCHELLES,1987-88,Africa,High Income,836.0,,2.7,5.8,7.7,5.0
+SYC,SEYCHELLES,2012,Africa,High Income,,1.2,4.3,10.2,7.9,3.6
+SYR,SYRIAN ARAB REPUBLIC,1993,Asia,Low Income,4154.0,4.5,10.0,15.0,32.8,11.5
+SYR,SYRIAN ARAB REPUBLIC,1995,Asia,Low Income,2425.0,,10.4,,26.5,11.3
+SYR,SYRIAN ARAB REPUBLIC,2000,Asia,Low Income,6262.0,,4.9,,24.3,6.0
+SYR,SYRIAN ARAB REPUBLIC,2001,Asia,Low Income,6260.0,5.3,10.2,19.7,31.7,11.5
+SYR,SYRIAN ARAB REPUBLIC,2006,Asia,Low Income,10595.0,4.8,10.3,18.7,28.7,10.0
+SYR,SYRIAN ARAB REPUBLIC,2009-10,Asia,Low Income,14335.0,5.5,11.5,17.9,27.9,10.4
+TCD,CHAD,1996-97,Africa,Low Income,5913.0,6.1,16.5,2.7,44.5,34.3
+TCD,CHAD,2000,Africa,Low Income,5191.0,4.2,13.9,2.7,38.9,29.2
+TCD,CHAD,2004,Africa,Low Income,4871.5,6.5,16.2,4.2,44.4,33.8
+TCD,CHAD,2010,Africa,Low Income,12706.2,6.3,16.3,2.8,38.7,30.3
+TCD,CHAD,2014-15,Africa,Low Income,11253.2,4.4,13.3,2.8,39.8,29.4
+TCD,CHAD,2017,Africa,Low Income,91845.0,3.6,13.5,2.0,32.1,24.3
+TCD,CHAD,2018,Africa,Low Income,,4.0,13.5,,31.9,24.7
+TCD,CHAD,2019,Africa,Low Income,12417.0,2.6,12.0,1.8,32.5,23.6
+TCD,CHAD,2019,Africa,Low Income,21612.4,4.5,13.9,2.3,37.8,29.2
+TGO,TOGO,1988,Africa,Low Income,1667.0,1.4,5.9,2.9,40.7,21.7
+TGO,TOGO,1996,Africa,Low Income,3761.0,,,,40.2,16.7
+TGO,TOGO,1998,Africa,Low Income,3603.0,3.6,12.4,2.3,33.2,23.8
+TGO,TOGO,2006,Africa,Low Income,3536.6,,,,29.9,
+TGO,TOGO,2008,Africa,Low Income,,0.7,6.0,,26.9,20.5
+TGO,TOGO,2009,Africa,Low Income,2970.6,1.0,6.1,1.1,27.0,16.6
+TGO,TOGO,2010,Africa,Low Income,4625.0,1.0,4.8,1.6,29.8,16.6
+TGO,TOGO,2010,Africa,Low Income,820093.9,0.8,4.7,0.7,27.0,15.1
+TGO,TOGO,2012,Africa,Low Income,2563.5,0.7,5.5,1.7,26.2,16.5
+TGO,TOGO,2013-14,Africa,Low Income,3324.6,1.5,6.6,2.0,27.6,16.1
+TGO,TOGO,2017,Africa,Low Income,4919.3,1.1,5.7,1.5,23.8,15.2
+THA,THAILAND,1987,Asia,Upper Middle Income,1843.0,0.9,5.7,1.3,24.6,20.2
+THA,THAILAND,1993,Asia,Upper Middle Income,11748.0,,7.3,,21.1,16.3
+THA,THAILAND,1995,Asia,Upper Middle Income,4178.0,,6.7,4.7,18.1,15.4
+THA,THAILAND,2005-06,Asia,Upper Middle Income,4711296.0,1.4,4.7,8.0,15.7,7.0
+THA,THAILAND,2012-13,Asia,Upper Middle Income,9203.0,2.2,6.7,10.9,16.4,9.2
+THA,THAILAND,2015-16,Asia,Upper Middle Income,11189.1,1.4,5.4,8.2,10.5,6.7
+THA,THAILAND,2019,Asia,Upper Middle Income,12558.7,2.7,7.7,9.2,13.4,7.7
+TJK,TAJIKISTAN,1999,Asia,Low Income,3599.0,,11.4,,41.5,
+TJK,TAJIKISTAN,2000,Asia,Low Income,5657.0,,9.4,,42.1,
+TJK,TAJIKISTAN,2001,Asia,Low Income,3704.0,,19.4,,43.2,
+TJK,TAJIKISTAN,2002,Asia,Low Income,4543.0,,6.1,,37.1,
+TJK,TAJIKISTAN,2003,Asia,Low Income,4654.0,,5.9,,42.4,
+TJK,TAJIKISTAN,2005,Asia,Low Income,4219.2,3.5,8.7,6.8,33.1,14.9
+TJK,TAJIKISTAN,2007,Asia,Low Income,5148057.0,3.0,6.9,12.0,39.3,15.1
+TJK,TAJIKISTAN,2009,Asia,Low Income,7516356.0,1.3,4.3,4.2,28.8,8.3
+TJK,TAJIKISTAN,2012,Asia,Low Income,5348.4,4.1,9.9,6.7,26.9,13.3
+TJK,TAJIKISTAN,2016,Asia,Low Income,8516492.0,1.2,3.5,3.7,19.6,6.4
+TJK,TAJIKISTAN,2017,Asia,Low Income,6716.0,1.8,5.6,3.3,17.5,7.6
+TKM,TURKMENISTAN,2000,Asia,Upper Middle Income,2928.0,,7.1,,28.1,10.5
+TKM,TURKMENISTAN,2006,Asia,Upper Middle Income,2039.5,2.1,7.2,4.5,18.9,9.2
+TKM,TURKMENISTAN,2015-16,Asia,Upper Middle Income,3718.4,1.1,4.2,5.9,11.5,3.2
+TKM,TURKMENISTAN,2019,Asia,Upper Middle Income,3653.3,1.1,4.1,3.1,7.2,3.1
+TLS,TIMOR-LESTE,2002,Asia,Lower Middle Income,4133.0,4.9,13.7,5.7,55.7,40.6
+TLS,TIMOR-LESTE,2003,Asia,Lower Middle Income,5255.0,,14.3,,54.8,41.5
+TLS,TIMOR-LESTE,2007-08,Asia,Lower Middle Income,145252.6,4.5,21.3,1.5,57.2,49.5
+TLS,TIMOR-LESTE,2009-10,Asia,Lower Middle Income,9113.6,7.6,18.9,5.8,57.5,44.9
+TLS,TIMOR-LESTE,2013,Asia,Lower Middle Income,1451857.8,2.1,9.9,1.6,51.7,37.5
+TON,TONGA,1986,Oceania,Upper Middle Income,1094.0,,1.3,,2.2,
+TON,TONGA,2012,Oceania,Upper Middle Income,,2.1,5.2,17.3,8.1,1.8
+TON,TONGA,2019,Oceania,Upper Middle Income,1308.9,0.4,1.1,11.2,2.2,0.8
+TTO,TRINIDAD AND TOBAGO,1987,Latin America and the Caribbean,High Income,826.0,1.2,4.8,3.5,6.3,6.2
+TTO,TRINIDAD AND TOBAGO,2000,Latin America and the Caribbean,High Income,761.0,0.9,5.2,5.0,5.3,4.3
+TTO,TRINIDAD AND TOBAGO,2011,Latin America and the Caribbean,High Income,1094.8,2.1,6.4,11.4,9.2,4.9
+TUN,TUNISIA,1988,Africa,Lower Middle Income,2015.0,0.6,3.1,3.7,18.5,7.9
+TUN,TUNISIA,1996-97,Africa,Lower Middle Income,891.0,,7.2,1.4,11.9,3.3
+TUN,TUNISIA,2000,Africa,Lower Middle Income,10553.0,,2.9,,16.8,3.5
+TUN,TUNISIA,2006,Africa,Lower Middle Income,2842.0,1.2,3.4,8.8,9.0,3.3
+TUN,TUNISIA,2011-12,Africa,Lower Middle Income,2677.3,1.7,2.8,14.3,10.1,2.3
+TUN,TUNISIA,2018,Africa,Lower Middle Income,3340.1,0.9,2.1,17.2,8.4,1.6
+TUR,TURKEY,1993,Asia,Upper Middle Income,3255.1,1.0,3.9,4.9,23.6,8.7
+TUR,TURKEY,1995,Asia,Upper Middle Income,2871.0,,,,,9.0
+TUR,TURKEY,1998,Asia,Upper Middle Income,2866.8,0.8,3.0,3.8,18.8,7.0
+TUR,TURKEY,2003-04,Asia,Upper Middle Income,3771.7,0.4,1.1,8.8,15.2,3.5
+TUR,TURKEY,2008,Asia,Upper Middle Income,2693.6,0.3,1.0,9.8,12.5,1.9
+TUR,TURKEY,2013-14,Asia,Upper Middle Income,2651.4,0.5,1.9,11.1,10.0,2.3
+TUR,TURKEY,2018-19,Asia,Upper Middle Income,2015.0,0.6,1.7,8.1,6.0,1.5
+TUV,TUVALU,2007,Oceania,Upper Middle Income,430.0,0.9,3.3,6.3,10.0,1.6
+TZA,UNITED REPUBLIC OF TANZANIA,1991-92,Africa,Lower Middle Income,6399.7,2.8,7.8,5.8,49.9,24.8
+TZA,UNITED REPUBLIC OF TANZANIA,1996,Africa,Lower Middle Income,5561.4,2.9,8.5,4.6,49.6,26.8
+TZA,UNITED REPUBLIC OF TANZANIA,1999,Africa,Lower Middle Income,2648.5,2.0,5.6,3.3,48.3,25.3
+TZA,UNITED REPUBLIC OF TANZANIA,2004-05,Africa,Lower Middle Income,8168.2,1.0,3.5,4.9,44.4,16.7
+TZA,UNITED REPUBLIC OF TANZANIA,2008-09,Africa,Lower Middle Income,5211950.5,0.8,2.9,4.7,43.2,16.4
+TZA,UNITED REPUBLIC OF TANZANIA,2009-10,Africa,Lower Middle Income,7675.9,1.3,4.9,5.4,42.1,16.1
+TZA,UNITED REPUBLIC OF TANZANIA,2010-11,Africa,Lower Middle Income,6497374.5,1.7,6.2,5.1,35.0,14.1
+TZA,UNITED REPUBLIC OF TANZANIA,2012-13,Africa,Lower Middle Income,6352019.0,1.5,4.4,5.1,37.4,13.1
+TZA,UNITED REPUBLIC OF TANZANIA,2014,Africa,Lower Middle Income,,0.9,3.8,3.5,34.7,13.4
+TZA,UNITED REPUBLIC OF TANZANIA,2015-16,Africa,Lower Middle Income,9885.6,1.2,4.5,3.7,34.5,13.7
+TZA,UNITED REPUBLIC OF TANZANIA,2018,Africa,Lower Middle Income,,0.4,3.5,2.8,31.8,14.6
+UGA,UGANDA,1988-89,Africa,Low Income,3819.2,0.9,3.1,3.6,47.7,19.7
+UGA,UGANDA,1995,Africa,Low Income,5012.0,2.0,5.9,5.0,45.7,20.8
+UGA,UGANDA,2000-01,Africa,Low Income,6314.9,1.5,5.0,4.9,44.9,19.2
+UGA,UGANDA,2006,Africa,Low Income,2742.2,2.2,6.2,4.9,38.4,16.3
+UGA,UGANDA,2009-10,Africa,Low Income,3086438.3,1.4,4.4,3.2,38.2,15.7
+UGA,UGANDA,2011,Africa,Low Income,2395.3,1.5,4.6,3.8,33.5,14.1
+UGA,UGANDA,2011-12,Africa,Low Income,2947915.0,0.3,4.2,5.8,33.7,11.9
+UGA,UGANDA,2013-14,Africa,Low Income,3537401.8,0.9,3.8,3.6,34.0,11.7
+UGA,UGANDA,2016,Africa,Low Income,5136.2,1.3,3.5,3.7,28.9,10.4
+UKR,UKRAINE,2000,Europe,Lower Middle Income,4247.0,3.8,8.2,26.5,22.9,4.1
+URY,URUGUAY,1987,Latin America and the Caribbean,High Income,3471.0,,,,21.0,6.5
+URY,URUGUAY,1999,Latin America and the Caribbean,High Income,11413.0,0.8,2.3,9.0,12.8,4.7
+URY,URUGUAY,2002,Latin America and the Caribbean,High Income,7091.0,0.5,2.4,10.0,14.7,5.4
+URY,URUGUAY,2003,Latin America and the Caribbean,High Income,2787.0,0.9,2.8,11.5,15.8,5.1
+URY,URUGUAY,2004,Latin America and the Caribbean,High Income,7012.0,0.7,3.0,9.4,13.9,6.0
+URY,URUGUAY,2007,Latin America and the Caribbean,High Income,3004.0,1.0,2.5,7.9,10.8,4.2
+URY,URUGUAY,2010-11,Latin America and the Caribbean,High Income,2979.0,0.0,1.3,7.2,10.7,4.0
+URY,URUGUAY,2013-14,Latin America and the Caribbean,High Income,156333.0,0.3,1.0,10.1,5.0,1.2
+URY,URUGUAY,2015-16,Latin America and the Caribbean,High Income,133912.5,0.2,0.7,10.4,10.8,3.2
+URY,URUGUAY,2018,Latin America and the Caribbean,High Income,189520.6,0.2,1.4,11.4,6.9,1.8
+USA,UNITED STATES,1988-94,Northern America,High Income,,0.1,0.5,6.1,3.1,0.8
+USA,UNITED STATES,1999-00,Northern America,High Income,,0.1,0.5,8.3,3.2,1.1
+USA,UNITED STATES,2001-02,Northern America,High Income,,0.0,0.3,7.6,3.1,0.8
+USA,UNITED STATES,2003-04,Northern America,High Income,,0.0,0.7,9.4,2.9,1.3
+USA,UNITED STATES,2005-06,Northern America,High Income,,0.2,0.9,8.0,3.1,0.7
+USA,UNITED STATES,2007-08,Northern America,High Income,,0.1,0.6,7.4,2.3,0.7
+USA,UNITED STATES,2009-10,Northern America,High Income,,0.0,0.1,9.0,2.8,1.0
+USA,UNITED STATES,2011-12,Northern America,High Income,,0.0,0.3,6.4,2.2,0.5
+USA,UNITED STATES,2013-14,Northern America,High Income,,0.0,0.3,8.2,2.4,0.7
+USA,UNITED STATES,2015-16,Northern America,High Income,,0.1,0.4,9.4,3.5,1.4
+USA,UNITED STATES,2017-18,Northern America,High Income,,0.0,0.1,9.4,3.4,0.4
+UZB,UZBEKISTAN,1996,Asia,Lower Middle Income,1148.0,6.1,10.7,15.9,39.5,13.3
+UZB,UZBEKISTAN,2002,Asia,Lower Middle Income,2523.9,3.9,9.0,11.0,24.9,7.4
+UZB,UZBEKISTAN,2006,Asia,Lower Middle Income,4882.7,1.6,4.4,12.2,19.6,4.4
+UZB,UZBEKISTAN,2017,Asia,Lower Middle Income,2061.5,0.3,1.8,4.6,10.8,2.9
+VEN,VENEZUELA (BOLIVARIAN REPUBLIC OF),1987,Latin America and the Caribbean,Upper Middle Income,18023.0,,2.2,9.0,7.0,3.9
+VEN,VENEZUELA (BOLIVARIAN REPUBLIC OF),1990,Latin America and the Caribbean,Upper Middle Income,180709.0,,5.7,4.0,18.6,6.7
+VEN,VENEZUELA (BOLIVARIAN REPUBLIC OF),1991,Latin America and the Caribbean,Upper Middle Income,261095.0,,4.5,4.3,18.2,5.4
+VEN,VENEZUELA (BOLIVARIAN REPUBLIC OF),1992,Latin America and the Caribbean,Upper Middle Income,257491.0,,4.3,4.9,18.3,4.5
+VEN,VENEZUELA (BOLIVARIAN REPUBLIC OF),1993,Latin America and the Caribbean,Upper Middle Income,256344.0,,4.0,4.9,17.4,4.0
+VEN,VENEZUELA (BOLIVARIAN REPUBLIC OF),1994,Latin America and the Caribbean,Upper Middle Income,235552.0,,3.8,5.0,17.9,3.9
+VEN,VENEZUELA (BOLIVARIAN REPUBLIC OF),1995,Latin America and the Caribbean,Upper Middle Income,341155.0,,3.8,4.7,18.9,4.1
+VEN,VENEZUELA (BOLIVARIAN REPUBLIC OF),1996,Latin America and the Caribbean,Upper Middle Income,344701.0,,3.8,4.7,19.3,4.4
+VEN,VENEZUELA (BOLIVARIAN REPUBLIC OF),1997,Latin America and the Caribbean,Upper Middle Income,291749.0,,3.8,5.0,19.9,4.5
+VEN,VENEZUELA (BOLIVARIAN REPUBLIC OF),1998,Latin America and the Caribbean,Upper Middle Income,299531.0,,4.4,4.9,19.2,4.6
+VEN,VENEZUELA (BOLIVARIAN REPUBLIC OF),1999,Latin America and the Caribbean,Upper Middle Income,377496.0,,4.0,5.2,18.3,4.1
+VEN,VENEZUELA (BOLIVARIAN REPUBLIC OF),2000,Latin America and the Caribbean,Upper Middle Income,321257.0,,3.9,5.3,17.4,3.9
+VEN,VENEZUELA (BOLIVARIAN REPUBLIC OF),2001,Latin America and the Caribbean,Upper Middle Income,,,4.4,5.4,17.3,4.0
+VEN,VENEZUELA (BOLIVARIAN REPUBLIC OF),2002,Latin America and the Caribbean,Upper Middle Income,,,4.8,5.4,17.6,4.2
+VEN,VENEZUELA (BOLIVARIAN REPUBLIC OF),2003,Latin America and the Caribbean,Upper Middle Income,,,5.2,5.3,17.7,4.6
+VEN,VENEZUELA (BOLIVARIAN REPUBLIC OF),2004,Latin America and the Caribbean,Upper Middle Income,,,5.2,5.2,17.1,4.5
+VEN,VENEZUELA (BOLIVARIAN REPUBLIC OF),2005,Latin America and the Caribbean,Upper Middle Income,,,4.8,5.5,16.2,4.1
+VEN,VENEZUELA (BOLIVARIAN REPUBLIC OF),2006,Latin America and the Caribbean,Upper Middle Income,,,4.8,6.1,16.2,3.9
+VEN,VENEZUELA (BOLIVARIAN REPUBLIC OF),2007,Latin America and the Caribbean,Upper Middle Income,242775.0,,5.0,6.1,15.6,3.7
+VEN,VENEZUELA (BOLIVARIAN REPUBLIC OF),2008,Latin America and the Caribbean,Upper Middle Income,,,4.5,6.3,14.6,3.2
+VEN,VENEZUELA (BOLIVARIAN REPUBLIC OF),2009,Latin America and the Caribbean,Upper Middle Income,,,4.1,6.4,13.4,2.9
+VNM,VIET NAM,1987-89,Asia,Lower Middle Income,7044.0,,11.1,,61.3,40.7
+VNM,VIET NAM,1992-93,Asia,Lower Middle Income,2702.0,1.3,6.7,2.9,61.5,36.6
+VNM,VIET NAM,1994,Asia,Lower Middle Income,37764.0,,13.5,,52.5,40.6
+VNM,VIET NAM,1998,Asia,Lower Middle Income,12919.0,,11.9,1.4,42.1,35.8
+VNM,VIET NAM,1999,Asia,Lower Middle Income,1540.0,2.8,11.0,1.8,43.7,31.1
+VNM,VIET NAM,2000,Asia,Lower Middle Income,3041.2,1.0,6.1,2.6,43.2,26.7
+VNM,VIET NAM,2002,Asia,Lower Middle Income,1529.0,2.4,8.9,2.6,37.5,23.4
+VNM,VIET NAM,2003,Asia,Lower Middle Income,1457.0,2.8,10.9,2.2,35.4,24.6
+VNM,VIET NAM,2004,Asia,Lower Middle Income,1500.0,2.8,11.3,2.7,33.7,23.8
+VNM,VIET NAM,2005,Asia,Lower Middle Income,1493.0,2.8,10.7,2.6,33.2,22.7
+VNM,VIET NAM,2006,Asia,Lower Middle Income,1531.0,2.5,9.9,3.1,31.8,22.1
+VNM,VIET NAM,2007,Asia,Lower Middle Income,1507.0,2.4,10.1,2.9,32.2,22.6
+VNM,VIET NAM,2008,Asia,Lower Middle Income,1484.0,2.5,9.7,3.0,30.5,20.2
+VNM,VIET NAM,2009-10,Asia,Lower Middle Income,,3.8,7.1,5.6,29.3,17.5
+VNM,VIET NAM,2010-11,Asia,Lower Middle Income,3606.9,1.2,4.1,4.5,22.7,11.7
+VNM,VIET NAM,2011,Asia,Lower Middle Income,,,6.6,,27.5,16.8
+VNM,VIET NAM,2012,Asia,Lower Middle Income,,,6.7,4.8,26.7,16.2
+VNM,VIET NAM,2013,Asia,Lower Middle Income,,1.3,6.6,4.6,25.9,15.3
+VNM,VIET NAM,2014,Asia,Lower Middle Income,,4.8,6.8,3.5,24.9,14.5
+VNM,VIET NAM,2015,Asia,Lower Middle Income,,1.4,6.4,5.3,24.6,14.1
+VNM,VIET NAM,2016,Asia,Lower Middle Income,,,,,24.3,13.8
+VNM,VIET NAM,2017,Asia,Lower Middle Income,,1.2,5.8,5.9,23.8,13.4
+VUT,VANUATU,1996,Oceania,Lower Middle Income,1297.0,,6.8,,25.7,10.6
+VUT,VANUATU,2007-08,Oceania,Lower Middle Income,1342.0,1.9,5.9,4.7,25.7,11.5
+VUT,VANUATU,2013,Oceania,Lower Middle Income,1327.7,1.5,4.7,4.9,28.9,11.7
+WSM,SAMOA,1999,Oceania,Upper Middle Income,1107.0,,1.3,6.2,6.4,1.7
+WSM,SAMOA,2014,Oceania,Upper Middle Income,2960.7,1.3,3.9,5.3,4.9,3.2
+WSM,SAMOA,2019-20,Oceania,Upper Middle Income,2625.0,,3.1,8.7,7.3,3.4
+YEM,YEMEN,1991-92,Asia,Low Income,3120.2,5.4,14.1,8.1,50.4,29.9
+YEM,YEMEN,1996,Asia,Low Income,3833.0,,17.4,6.9,50.4,34.2
+YEM,YEMEN,1997,Asia,Low Income,8222.3,6.8,16.5,3.7,55.2,43.0
+YEM,YEMEN,2003,Asia,Low Income,7801.0,6.4,15.3,4.9,57.3,45.3
+YEM,YEMEN,2005-06,Asia,Low Income,2729321.3,4.4,13.8,6.3,57.0,36.7
+YEM,YEMEN,2011,Asia,Low Income,3769453.0,3.4,13.3,1.5,46.6,35.5
+YEM,YEMEN,2013,Asia,Low Income,14623.8,5.4,16.4,2.5,46.4,39.9
+ZAF,SOUTH AFRICA,1994-95,Africa,Upper Middle Income,9807.0,,3.3,10.3,28.7,8.0
+ZAF,SOUTH AFRICA,1999,Africa,Upper Middle Income,1556.0,,4.5,10.4,30.1,9.8
+ZAF,SOUTH AFRICA,2008,Africa,Upper Middle Income,3151438.0,2.4,4.8,13.2,24.9,8.8
+ZAF,SOUTH AFRICA,2014-15,Africa,Upper Middle Income,5116509.5,1.3,3.5,13.6,21.4,5.1
+ZAF,SOUTH AFRICA,2016,Africa,Upper Middle Income,1416.0,0.6,2.5,13.3,27.4,5.9
+ZAF,SOUTH AFRICA,2017,Africa,Upper Middle Income,4829361.5,1.7,3.4,11.6,21.4,5.5
+ZMB,ZAMBIA,1992,Africa,Lower Middle Income,5057.0,2.2,6.3,4.7,46.3,21.2
+ZMB,ZAMBIA,1995,Africa,Lower Middle Income,,,,,58.1,
+ZMB,ZAMBIA,1996-97,Africa,Lower Middle Income,5611.7,1.7,5.3,6.2,48.6,19.6
+ZMB,ZAMBIA,1999,Africa,Lower Middle Income,1105299.6,1.8,5.0,14.0,59.2,19.6
+ZMB,ZAMBIA,2001-02,Africa,Lower Middle Income,6023.1,2.3,6.2,5.9,52.5,23.2
+ZMB,ZAMBIA,2007,Africa,Lower Middle Income,5933.4,2.3,5.6,8.4,45.8,14.9
+ZMB,ZAMBIA,2013-14,Africa,Lower Middle Income,12876.6,2.5,6.2,6.2,40.0,14.9
+ZMB,ZAMBIA,2018-19,Africa,Lower Middle Income,9689.1,1.5,4.2,5.2,34.6,11.8
+ZWE,ZIMBABWE,1987,Africa,Lower Middle Income,419964.0,,,,,10.5
+ZWE,ZIMBABWE,1988-89,Africa,Lower Middle Income,2470.0,0.4,1.7,5.4,31.0,8.0
+ZWE,ZIMBABWE,1994,Africa,Lower Middle Income,2070.0,1.7,5.3,6.4,28.5,11.8
+ZWE,ZIMBABWE,1999,Africa,Lower Middle Income,3181.5,4.1,8.3,10.5,33.8,11.5
+ZWE,ZIMBABWE,2005-06,Africa,Lower Middle Income,5272.6,2.9,7.2,8.8,35.3,14.0
+ZWE,ZIMBABWE,2009,Africa,Lower Middle Income,6195.5,0.5,2.4,3.5,35.1,11.7
+ZWE,ZIMBABWE,2010-11,Africa,Lower Middle Income,5413.6,0.8,3.2,5.8,32.2,10.2
+ZWE,ZIMBABWE,2014,Africa,Lower Middle Income,9591.3,0.7,3.2,3.6,27.6,11.2
+ZWE,ZIMBABWE,2015,Africa,Lower Middle Income,6380.0,1.1,3.3,5.6,27.1,8.5
+ZWE,ZIMBABWE,2019,Africa,Lower Middle Income,5977.8,0.3,2.9,2.5,23.5,9.7
